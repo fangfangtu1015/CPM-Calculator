@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f172a'/%3E%3Crect x='18' y='55' width='16' height='30' rx='3' fill='%232563eb'/%3E%3Crect x='42' y='35' width='16' height='50' rx='3' fill='%232563eb'/%3E%3Crect x='66' y='15' width='16' height='70' rx='3' fill='%232563eb'/%3E%3C/svg%3E">
+  <title>Viewable CPM (vCPM): Calculate What You Really Paid for Seen Ads</title>
+  <meta name="description" content="Served impressions are not seen impressions. Learn the MRC viewability rules, the vCPM formula, worked examples, and how to negotiate viewability guarantees.">
+  <link rel="canonical" href="https://cpmcalc.org/blog/viewable-cpm-guide/">
+  <meta property="og:title" content="Viewable CPM (vCPM): Calculate What You Really Paid for Seen Ads">
+  <meta property="og:description" content="Served impressions are not seen impressions. Learn the MRC viewability rules, the vCPM formula, worked examples, and how to negotiate viewability guarantees.">
+  <meta property="og:url" content="https://cpmcalc.org/blog/viewable-cpm-guide/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CPM Calculator">
+  <meta property="og:image" content="https://cpmcalc.org/images/blog-viewable-cpm.webp">
+  <meta property="og:image:alt" content="CPM Calculator - Free Online Advertising Cost Calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Viewable CPM (vCPM): Calculate What You Really Paid for Seen Ads">
+  <meta name="twitter:description" content="Served impressions are not seen impressions. Learn the MRC viewability rules, the vCPM formula, worked examples, and how to negotiate viewability guarantees.">
+  <meta name="twitter:image" content="https://cpmcalc.org/images/blog-viewable-cpm.webp">
+  <meta property="article:published_time" content="2026-12-08T00:00:00+08:00">
+  <meta property="article:modified_time" content="2026-12-08T00:00:00+08:00">
+  <meta property="article:author" content="https://cpmcalc.org/about/">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Viewable CPM (vCPM): Calculate What You Really Paid for Seen Ads",
+    "description": "Served impressions are not seen impressions. Learn the MRC viewability rules, the vCPM formula, worked examples, and how to negotiate viewability guarantees.",
+    "url": "https://cpmcalc.org/blog/viewable-cpm-guide/",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CPM Calculator",
+      "url": "https://cpmcalc.org"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "CPM Calculator"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://cpmcalc.org/blog/viewable-cpm-guide/"
+    }
+  }
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://cpmcalc.org"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://cpmcalc.org/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Viewable CPM (vCPM) Guide",
+      "item": "https://cpmcalc.org/blog/viewable-cpm-guide/"
+    }
+  ]
+}
+</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N3SVWWKV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../../" class="logo"><span class="logo-icon">&#x1F4CA;</span> CPM Calculator</a>
+      <button class="mobile-toggle" onclick="document.querySelector('nav').classList.toggle('open')">&#9776;</button>
+      <nav>
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li class="has-dropdown">
+            <a href="../../calculators/youtube-cpm-calculator/">Calculators</a>
+            <ul class="dropdown-menu">
+              <li class="dropdown-label">Platform CPM</li>
+              <li><a href="../../calculators/youtube-cpm-calculator/">YouTube CPM Calculator</a></li>
+              <li><a href="../../calculators/tiktok-cpm-calculator/">TikTok CPM Calculator</a></li>
+              <li><a href="../../calculators/instagram-cpm-calculator/">Instagram CPM Calculator</a></li>
+              <li><a href="../../calculators/facebook-ads-cpm-calculator/">Facebook Ads CPM</a></li>
+              <li><a href="../../calculators/google-ads-cpm-calculator/">Google Ads CPM</a></li>
+              <li><a href="../../calculators/display-ads-cpm-calculator/">Display Ads CPM</a></li>
+              <li class="dropdown-divider"></li>
+              <li class="dropdown-label">Revenue &amp; Rates</li>
+              <li><a href="../../calculators/ecpm-calculator/">eCPM Calculator</a></li>
+              <li><a href="../../calculators/adsense-revenue-calculator/">AdSense Revenue</a></li>
+              <li><a href="../../calculators/sponsored-post-calculator/">Sponsored Post Rate</a></li>
+              <li><a href="../../calculators/influencer-rate-calculator/">Influencer Rate</a></li>
+              <li><a href="../../calculators/youtube-rpm-calculator/">YouTube RPM Calculator</a></li>
+              <li><a href="../../calculators/tiktok-rpm-calculator/">TikTok RPM Calculator</a></li>
+              <li class="dropdown-divider"></li>
+              <li class="dropdown-label">Converters</li>
+              <li><a href="../../calculators/cpm-to-cpc-converter/">CPM to CPC</a></li>
+              <li><a href="../../calculators/cpm-to-rpm-converter/">CPM to RPM</a></li>
+              <li><a href="../../calculators/batch-cpm-calculator/">Batch CPM Calculator</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="../../benchmarks/average-cpm-by-country/">Benchmarks</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../benchmarks/average-cpm-by-country/">CPM by Country</a></li>
+              <li><a href="../../benchmarks/youtube-cpm-by-niche/">YouTube CPM by Niche</a></li>
+              <li><a href="../../benchmarks/average-rpm-by-platform/">RPM by Platform</a></li>
+            </ul>
+          </li>
+          <li><a href="../" class="active">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../../blog/">Blog</a> &rsaquo; Viewable CPM Guide</div>
+    <h1>Viewable CPM: What You Actually Paid for Impressions People Saw</h1>
+    <p>An impression that was served below the fold, in a background tab, or for a fraction of a second is not attention. This guide covers the MRC rules, the vCPM formula, and how to turn viewability into a negotiation lever.</p>
+  </section>
+
+  <div class="container" style="max-width:780px;padding-top:20px;">
+  <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:16px;">Published: Dec 8, 2026 &middot; Updated: Dec 8, 2026 &middot; 10 min read</p>
+</div>
+
+<div style="max-width:780px;margin:0 auto 24px;border-radius:var(--radius);overflow:hidden;">
+  <img src="/images/blog-viewable-cpm.webp" alt="Viewable CPM guide: served versus seen impressions" loading="lazy" width="1792" height="1024" style="width:100%;height:auto;display:block;">
+</div>
+
+  <main class="article-content">
+    <div class="toc">
+      <h4>Table of Contents</h4>
+      <ol>
+        <li><a href="#served-vs-seen">Served vs Seen: Why the Gap Exists</a></li>
+        <li><a href="#mrc-standard">The MRC Viewability Standard</a></li>
+        <li><a href="#vcpm-formula">The Viewable CPM Formula</a></li>
+        <li><a href="#worked-examples">Worked Examples</a></li>
+        <li><a href="#finding-data">Where to Find Viewability Data</a></li>
+        <li><a href="#billing-model">vCPM as a Billing Model</a></li>
+        <li><a href="#benchmarks">What Viewability Rates to Expect</a></li>
+        <li><a href="#negotiation">Using Viewability in Negotiations</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </div>
+
+    <p>Every CPM you have ever been quoted is a price per thousand <strong>served</strong> impressions. But an ad can be "served" while nobody ever looks at it: it renders below the fold and the reader never scrolls, it loads in a background tab, it flashes in a viewport for 200 milliseconds as the page scrolls past, or it sits inside an iframe the visitor never sees. Viewability is the discipline of measuring what was actually on screen, and <strong>viewable CPM (vCPM)</strong> is the price you paid for those seen impressions.</p>
+
+    <p>The gap is not cosmetic. If two-thirds of your impressions are viewable, your real cost per thousand seen impressions is roughly 50% higher than the CPM on your invoice. This guide walks through the standard, the formula, the worked math, and how to use viewability commitments in negotiations. The base CPM formula itself is covered in our <a href="../../blog/cpm-formula-how-it-works/">complete CPM formula guide</a>; fraud-related adjustments are covered in <a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM</a>.</p>
+
+    <h2 id="served-vs-seen">Served vs Seen: Why the Gap Exists</h2>
+
+    <p>Ad servers count an impression the moment an ad is delivered to a browser or app. Delivery, however, only means the auction cleared and the creative loaded. Whether the pixels were ever inside the visible area of the screen, for how long, and how much of the ad was visible are separate questions that delivery counts cannot answer. The most common reasons an impression is served but never seen:</p>
+
+    <ul>
+      <li><strong>Below-the-fold placement:</strong> the ad renders far down the page, and the visitor leaves before scrolling to it.</li>
+      <li><strong>Background tabs:</strong> the page opens in a tab the user never looks at; the ad loads and counts as served.</li>
+      <li><strong>Instant scroll-past:</strong> mobile users scroll quickly, and an ad passes through the viewport for a few hundred milliseconds, too brief to register.</li>
+      <li><strong>Pre-loading and lazy loading that miscounts:</strong> impressions registered before an ad is actually displayed.</li>
+      <li><strong>Stacked or stuffed placements:</strong> multiple ads stacked in one slot or a 1&times;1 pixel "stuffing" an ad into an invisible area, inflating impression counts on low-quality inventory.</li>
+    </ul>
+
+    <p>Because these failure modes vary enormously by placement and publisher, the share of viewable impressions ranges from well above 70% on premium, above-the-fold inventory to well below 40% on the worst long-tail supply. Averaging across the open web, measurement vendors and Google's Active View reporting have historically put display viewability in the 60&ndash;70% range for well-managed buys; treat that as a planning assumption, not a guarantee for any specific placement.</p>
+
+    <h2 id="mrc-standard">The MRC Viewability Standard</h2>
+
+    <p>Viewability is not a matter of opinion. The Media Rating Council (MRC) publishes the measurement standards that platforms, verification vendors, and accreditations are built on, and Google's Active View reporting implements them. Per Google's documentation of the MRC guidelines (<a href="https://support.google.com/google-ads/answer/7029393" target="_blank" rel="nofollow noopener noreferrer">Google Ads Help</a>, 2026):</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Format</th>
+          <th>Viewable when&hellip;</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Standard display</strong></td>
+          <td>At least 50% of the ad's pixels are visible on screen for at least 1 continuous second</td>
+        </tr>
+        <tr>
+          <td><strong>Large display (242,500 px or more, e.g., 970&times;250)</strong></td>
+          <td>At least 30% of pixels visible for at least 1 second</td>
+        </tr>
+        <tr>
+          <td><strong>In-stream video</strong></td>
+          <td>At least 50% of pixels visible for at least 2 continuous seconds</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Three details matter when you use these numbers:</p>
+    <ul>
+      <li><strong>"Measurable" comes first.</strong> A vendor can only judge viewability on impressions it can measure (tags loaded, page renderable). Reports usually show measurable rate alongside viewable rate, and viewability percentages are calculated against measurable impressions, not all served impressions.</li>
+      <li><strong>The standard is a floor, not a goal.</strong> A one-second exposure meets the definition but is a low bar for attention; "viewable" impressions still vary in quality. That is why vendors also report metrics like time-in-view and audible/visible play time.</li>
+      <li><strong>Accreditation matters.</strong> MRC accreditation signals that a vendor's measurement follows the standards. When comparing viewability numbers from two sources, check which one is accredited and whether both use the same thresholds.</li>
+    </ul>
+
+    <h2 id="vcpm-formula">The Viewable CPM Formula</h2>
+
+    <p>Viewable CPM re-states your cost against impressions that met the standard. If the platform gives you a viewability rate, the calculation is:</p>
+
+    <div class="formula-box">
+      Viewable CPM = Total Cost &divide; (Total Impressions &times; Viewability Rate) &times; 1,000
+    </div>
+
+    <p>Equivalently, when you already have a reported CPM:</p>
+
+    <div class="formula-box">
+      Viewable CPM = Reported CPM &divide; Viewability Rate
+    </div>
+
+    <p>The same relationship works for any single impression: a viewable impression costs more than a served impression by exactly the inverse of the viewability rate. At 50% viewability, every viewable impression costs double the served price.</p>
+
+    <h3>The denominator trap: measurable vs served</h3>
+
+    <p>There is one more subtlety that changes the arithmetic. Viewability rate is calculated over <strong>measurable</strong> impressions, not over the impressions you paid for:</p>
+
+    <div class="formula-box">
+      Viewability Rate = Viewable Impressions &divide; Measurable Impressions
+    </div>
+
+    <p>An impression is measurable only if the measurement script actually ran and could observe the viewport: tags that never fired, requests that timed out, and slots rendered after the visitor left fall outside the denominator entirely. That unmeasured tail is invisible in the viewability rate but fully priced in your invoice. The ANA's programmatic transparency benchmarking has repeatedly found non-measurable impressions to be a larger share of spend than non-viewable ones, which means the biggest visibility hole often sits outside the metric everyone quotes. When you build a true-CPM model, state explicitly how you treat the unmeasurable remainder: excluding it is conservative; extrapolating the measured rate onto it (as some contracts do) is the seller-friendly alternative. Our <a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM</a> guide and the <a href="../../blog/cpm-formula-how-it-works/#true-cpm">true CPM formula</a> take the conservative approach.</p>
+
+    <h2 id="worked-examples">Worked Examples</h2>
+
+    <h3>Example 1: Standard Display Buy at 70% Viewability</h3>
+    <p>A campaign spends $10,000, delivers 2,000,000 impressions, and the verification report shows a 70% viewability rate.</p>
+    <div class="formula-box">
+      Reported CPM = ($10,000 &divide; 2,000,000) &times; 1,000 = $5.00<br>
+      Viewable CPM = $5.00 &divide; 0.70 = $7.14
+    </div>
+    <p>The $5.00 headline CPM is really $7.14 per thousand impressions that had a real chance of being seen, a 43% uplift.</p>
+
+    <h3>Example 2: Social Feed Campaign at 68% Viewability</h3>
+    <p>A Facebook + Instagram awareness campaign spends $15,000 for 2,500,000 impressions with 68% measured viewability.</p>
+    <div class="formula-box">
+      Reported CPM = ($15,000 &divide; 2,500,000) &times; 1,000 = $6.00<br>
+      Viewable CPM = $6.00 &divide; 0.68 = $8.82
+    </div>
+    <p>The same campaign's effective CPC is also worth recomputing: at a 1.2% CTR, CPC = $6.00 &divide; (0.012 &times; 1,000) = $0.50 on served impressions, but only clicked impressions that were actually viewable can convert, so the viewability-adjusted cost per "opportunity to click" is higher.</p>
+
+    <h3>Example 3: Distressed Inventory at 40% Viewability</h3>
+    <p>A remnant network offers a $3.00 CPM. Verification shows 40% viewability.</p>
+    <div class="formula-box">
+      Viewable CPM = $3.00 &divide; 0.40 = $7.50
+    </div>
+    <p>The "cheap" $3 CPM is more expensive per seen impression than the $5 CPM at 70% viewability in Example 1 ($7.14). This is the single most common way buyers overpay: they compare headline CPMs and the low-viewability inventory wins auctions it should lose.</p>
+
+    <div class="key-point">
+      <strong>Rule of thumb:</strong> rank placements by viewable CPM, not reported CPM, whenever viewability data is available. A placement at a 15% higher headline CPM with 20 points more viewability is usually the cheaper buy per seen impression.
+    </div>
+
+    <h2 id="finding-data">Where to Find Viewability Data</h2>
+
+    <p>You cannot adjust for viewability without measurement. Sources, from simplest to most rigorous:</p>
+
+    <ul>
+      <li><strong>Google Ads (Display and YouTube):</strong> add the Active View columns through Columns &rarr; Modify columns, including <em>Viewable impressions</em>, <em>% viewable impressions</em>, and <em>Cost per viewable impression</em>. Google reports these metrics against the MRC standard above.</li>
+      <li><strong>Google Ad Manager (publishers):</strong> Active View metrics are available in reports, including viewable impressions, measurable impressions, and time-based metrics; the viewable-impression metric is MRC-accredited for display, video, and rich media on desktop, mobile web, and in-app.</li>
+      <li><strong>Third-party verification:</strong> independent vendors such as DoubleVerify, Integral Ad Science (IAS), and similar MRC-accredited providers wrap tags around creatives and report viewability independent of the platform's self-reporting. On open-web programmatic buys, third-party measurement is the norm.</li>
+      <li><strong>Walled gardens:</strong> platforms like Meta and TikTok report their own on-screen impression definitions but do not expose MRC-standard viewability metrics the way Google does, which is one reason cross-platform viewability comparisons are imprecise.</li>
+    </ul>
+
+    <h2 id="billing-model">vCPM as a Billing Model</h2>
+
+    <p>There are two different things called vCPM, and mixing them up causes real budget errors:</p>
+
+    <ol>
+      <li><strong>vCPM as a metric (what this guide calculates):</strong> a post-hoc efficiency measure derived from spend, impressions, and viewability. Your contract is still priced on served impressions.</li>
+      <li><strong>vCPM as a billing model:</strong> a deal where you pay only for viewable impressions at an agreed vCPM rate. The seller takes on the viewability risk; the quoted vCPM is understandably higher than the served CPM for the same inventory, because you are paying only for the subset that meets the standard.</li>
+    </ol>
+
+    <p>When a proposal quotes a vCPM, always ask which definition applies and reconcile it against your own measurement. Compare like with like: a $9 billing vCPM against a $6 served CPM is not automatically worse; if measured viewability is 65%, the served buy's metric-equivalent vCPM is $9.23, and the billing vCPM is actually competitive.</p>
+
+    <h2 id="benchmarks">What Viewability Rates to Expect</h2>
+
+    <p>The most widely cited 2026 measured dataset is Integral Ad Science's 21st Media Quality Report (published July 2026, measuring 2025 open-web activity across more than 300 billion daily digital interactions):</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Segment</th>
+          <th>Measured viewability</th>
+          <th>What it tells you</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Global display</td>
+          <td><strong>67.9%</strong></td>
+          <td>The market baseline the 60&ndash;70% planning range tracks</td>
+        </tr>
+        <tr>
+          <td>Global video / OLV</td>
+          <td><strong>79.7%</strong></td>
+          <td>Video clears the 2-second standard far more often</td>
+        </tr>
+        <tr>
+          <td>Desktop display</td>
+          <td>71.6%</td>
+          <td>Larger viewports and steadier attention</td>
+        </tr>
+        <tr>
+          <td>Mobile web display</td>
+          <td>64.5%</td>
+          <td>Where most quality risk concentrates (see below)</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:0.85rem;color:var(--text-light);"><strong>Sources &amp; methodology:</strong> Integral Ad Science, 21st Edition Media Quality Report, published July 2026, measuring 2025 open-web activity; rates are impression-level percentages computed by IAS measurement tags. MRC viewability thresholds per <a href="https://support.google.com/google-ads/answer/7029393" target="_blank" rel="nofollow noopener noreferrer">Google Ads Help</a> (2026) and <a href="https://www.mediaRatingcouncil.org/" target="_blank" rel="nofollow noopener noreferrer">MRC</a> guidelines. Premium direct placements can exceed these averages, and long-tail open exchange can fall well below them; treat market averages as context and replace them with your own verification reports.</p>
+
+    <p>Two details in that data matter more than the averages. First, the <strong>video-display gap is nearly 12 points</strong>: video is both more viewable and more expensive, so a blended CPM comparison across formats is a comparison of different products. Second, the damage concentrates by device: mobile web trails desktop display, and the same IAS edition attributes a disproportionate share of made-for-advertising and ad-clutter exposure to mobile web supply. A blended viewability rate that "looks fine" can hide almost all of its risk in one placement type.</p>
+
+    <h2 id="negotiation">Using Viewability in Negotiations</h2>
+
+    <p>Viewability is one of the few quality metrics you can write into a contract. Practical levers, in order of usefulness:</p>
+
+    <ol>
+      <li><strong>Set a viewability floor.</strong> A 60&ndash;70% MRC-standard commitment is a normal ask for display campaigns; premium placements can support higher. Clarify whether the guarantee applies to your third-party measurement or the seller's own numbers, and which vendor arbitrates.</li>
+      <li><strong>Add a measurability commitment.</strong> Almost nobody negotiates this, yet it guards the 15%-sized hole described above: a minimum share of impressions that must be measurable by the controlling vendor, with the unmeasurable remainder excluded from billing or credited at the measured rate. Name a controlling measurement vendor and a discrepancy tolerance (10% of impressions is the widely used reconciliation trigger).</li>
+      <li><strong>Attach a remedy.</strong> A guarantee without a remedy is decoration. Ask for makegood impressions, a rate adjustment, or the right to cancel if the floor is missed over a defined measurement window.</li>
+      <li><strong>Specify placements and exclusions.</strong> Above-the-fold, fixed positions, app exclusion lists, and MFA exclusions prevent the low-viewability tail from entering your buy in the first place; prevention beats remediation.</li>
+      <li><strong>Require verification tags.</strong> Insist that third-party measurement tags (IAS, DoubleVerify, or equivalent) can serve on the inventory, and get reporting access at the domain and placement level.</li>
+      <li><strong>Review time-in-view, not just viewability.</strong> If the seller can report average time-in-view, negotiate around it for brand campaigns; one second meets the standard but two or five seconds is where recall lives.</li>
+    </ol>
+
+    <div class="key-point">
+      <strong>Worked negotiation example:</strong> a seller quotes a $6.00 CPM at 65% measured viewability, which equals a $9.23 viewable CPM. A competitor quotes $7.00 at 75%, which equals $9.33. The $6 quote is marginally better per seen impression, but only if the 65% measurement holds under your own verification. Write the floor into the deal and the comparison becomes enforceable instead of theoretical.
+    </div>
+
+    <h2 id="faq">FAQ</h2>
+
+    <h3>Is viewable CPM the same as vCPM?</h3>
+    <p>Yes, vCPM is the standard abbreviation for viewable CPM. Just confirm whether a document uses vCPM as a derived metric (calculated from viewability rate) or as a billing model (paying only for viewable impressions); the formulas differ as described above.</p>
+
+    <h3>What viewability rate should I require?</h3>
+    <p>For display, 60&ndash;70% measured against the MRC standard is a reasonable floor for most buys, with premium placements supporting higher commitments. For in-stream video, expectations are structurally higher because of the player context. Benchmarks are a starting position; your own historical measurement is the better anchor.</p>
+
+    <h3>Why doesn't Meta report viewability like Google?</h3>
+    <p>Meta applies its own on-screen impression definition inside Ads Manager and historically has not exposed MRC-standard viewable-impression metrics at the same granularity as Google's Active View. That makes cross-platform viewability comparisons imprecise; keep viewability analysis within platforms that report it against the standard, and judge social platforms on their own engagement metrics.</p>
+
+    <h3>Does viewability fix ad fraud?</h3>
+    <p>No, they are different problems. Viewability measures whether a served impression had an opportunity to be seen; invalid traffic measures whether the impression came from a human at all. A bot can produce fully "viewable" impressions inside a real browser window. Apply both adjustments; the combined formula lives in <a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM</a> and in the <a href="../../blog/cpm-formula-how-it-works/#true-cpm">true CPM section of our formula guide</a>.</p>
+
+    <div style="font-size:0.85rem;color:var(--text-light);margin-top:32px;padding:16px;background:#f8f9fa;border-radius:var(--radius);border-left:3px solid var(--primary);">
+      <strong>Sources &amp; methodology notes:</strong>
+      <ul style="margin:8px 0 0 18px;">
+        <li>Google Ads Help. <em>About viewability and Active View reporting metrics.</em> 2026. Source for MRC viewability thresholds and Active View metric definitions. <a href="https://support.google.com/google-ads/answer/7029393" target="_blank" rel="nofollow noopener noreferrer">https://support.google.com/google-ads/answer/7029393</a></li>
+        <li>Media Rating Council (MRC). Viewable ad impression measurement guidelines and accreditation program. <a href="https://www.mediaRatingcouncil.org/" target="_blank" rel="nofollow noopener noreferrer">https://www.mediaRatingcouncil.org/</a></li>
+        <li>IAB. Measurement guidelines hub covering viewability and related digital measurement standards. <a href="https://www.iab.com/guidelines/" target="_blank" rel="nofollow noopener noreferrer">https://www.iab.com/guidelines/</a></li>
+        <li>Integral Ad Science. <em>21st Media Quality Report.</em> Published July 2026; measures 2025 open-web activity across 300B+ daily digital interactions. Source for the 67.9% display, 79.7% video, 71.6% desktop, and 64.5% mobile web viewability figures.</li>
+        <li>Association of National Advertisers (ANA). Programmatic Transparency Benchmark (with TAG TrustNet and Fiducia), Q3 2025&ndash;Q2 2026 editions. Source for the non-measurable vs non-viewable spend comparison and the measurability clause rationale. <a href="https://www.ana.net/media" target="_blank" rel="nofollow noopener noreferrer">https://www.ana.net/media</a></li>
+        <li><strong>Planning assumptions:</strong> the viewability ranges in this article are directional industry benchmarks, not guarantees. Verify against your own MRC-accredited measurement before making budget decisions.</li>
+      </ul>
+    </div>
+
+    <div class="related-links">
+      <h3>Related Tools &amp; Articles</h3>
+      <ul>
+        <li><a href="../../blog/cpm-formula-how-it-works/">CPM Formula: The Complete Guide</a></li>
+        <li><a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM: Removing Invalid Traffic</a></li>
+        <li><a href="../../blog/gross-vs-net-cpm/">Gross vs Net CPM</a></li>
+        <li><a href="../../calculators/display-ads-cpm-calculator/">Display Ads CPM Calculator</a></li>
+        <li><a href="../../calculators/google-ads-cpm-calculator/">Google Ads CPM Calculator</a></li>
+        <li><a href="../../benchmarks/average-cpm-by-country/">Average CPM by Country 2026</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>CPM Calculator</h4>
+        <p style="font-size:0.88rem;margin-bottom:10px;">Free online tools for calculating and optimizing advertising costs.</p>
+        <p style="font-size:0.88rem;margin-bottom:10px;"><a href="mailto:contact@cpmcalc.org" style="color:var(--primary);">contact@cpmcalc.org</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="../../calculators/youtube-cpm-calculator/">YouTube CPM Calculator</a></li>
+          <li><a href="../../calculators/tiktok-cpm-calculator/">TikTok CPM Calculator</a></li>
+          <li><a href="../../calculators/ecpm-calculator/">eCPM Calculator</a></li>
+          <li><a href="../../calculators/cpm-to-cpc-converter/">CPM to CPC Converter</a></li>
+          <li><a href="../../calculators/adsense-revenue-calculator/">AdSense Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Benchmarks</h4>
+        <ul>
+          <li><a href="../../benchmarks/average-cpm-by-country/">CPM by Country</a></li>
+          <li><a href="../../benchmarks/youtube-cpm-by-niche/">YouTube CPM by Niche</a></li>
+          <li><a href="../../benchmarks/average-rpm-by-platform/">RPM by Platform</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="../../blog/cpm-formula-how-it-works/">CPM Formula Guide</a></li>
+          <li><a href="../../blog/viewable-cpm-guide/">Viewable CPM Guide</a></li>
+          <li><a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM</a></li>
+          <li><a href="../../blog/gross-vs-net-cpm/">Gross vs Net CPM</a></li>
+          <li><a href="../../about/">About Us</a></li>
+          <li><a href="../../contact/">Contact</a></li>
+          <li><a href="../../privacy/">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CPM Calculator. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="../../about/">About</a>
+        <a href="../../contact/">Contact</a>
+        <a href="../../privacy/">Privacy</a>
+      </div>
+    </div>
+  </footer>
+<script>
+document.querySelectorAll('.has-dropdown > a').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    if (window.innerWidth <= 768) {
+      if (!this.parentElement.classList.contains('open')) {
+        e.preventDefault();
+        this.parentElement.classList.add('open');
+      }
+    }
+  });
+});
+</script>
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:20px;z-index:9999;box-shadow:0 -2px 10px rgba(0,0,0,0.2);">
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;">
+    <p style="margin:0;flex:1;font-size:0.9rem;line-height:1.5;">
+      We use cookies to improve your experience. By continuing to use this site, you agree to our use of cookies.
+      <a href="/privacy/" style="color:#4a9eff;text-decoration:underline;">Learn more</a>
+    </p>
+    <div style="display:flex;gap:10px;flex-shrink:0;">
+      <button onclick="acceptCookies()" style="background:#4a9eff;color:#fff;border:none;padding:10px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:0.9rem;">Accept</button>
+      <button onclick="declineCookies()" style="background:transparent;color:#fff;border:1px solid #fff;padding:10px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:0.9rem;">Decline</button>
+    </div>
+  </div>
+</div>
+<script>
+function acceptCookies(){localStorage.setItem('cookie_consent','accepted');document.getElementById('cookie-banner').style.display='none';}
+function declineCookies(){localStorage.setItem('cookie_consent','declined');document.getElementById('cookie-banner').style.display='none';}
+if(!localStorage.getItem('cookie_consent')){document.getElementById('cookie-banner').style.display='block';}
+</script>
+</body>
+</html>

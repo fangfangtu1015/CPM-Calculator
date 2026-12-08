@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f172a'/%3E%3Crect x='18' y='55' width='16' height='30' rx='3' fill='%232563eb'/%3E%3Crect x='42' y='35' width='16' height='50' rx='3' fill='%232563eb'/%3E%3Crect x='66' y='15' width='16' height='70' rx='3' fill='%232563eb'/%3E%3C/svg%3E">
+  <title>Fraud-Adjusted CPM: What Invalid Traffic Really Costs You</title>
+  <meta name="description" content="Invalid traffic inflates impression counts and hides your real CPM. Learn GIVT vs SIVT, the clean CPM formula, detection methods, and supply-chain defenses for 2026.">
+  <link rel="canonical" href="https://cpmcalc.org/blog/fraud-adjusted-cpm/">
+  <meta property="og:title" content="Fraud-Adjusted CPM: What Invalid Traffic Really Costs You">
+  <meta property="og:description" content="Invalid traffic inflates impression counts and hides your real CPM. Learn GIVT vs SIVT, the clean CPM formula, detection methods, and supply-chain defenses for 2026.">
+  <meta property="og:url" content="https://cpmcalc.org/blog/fraud-adjusted-cpm/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CPM Calculator">
+  <meta property="og:image" content="https://cpmcalc.org/images/blog-fraud-adjusted-cpm.webp">
+  <meta property="og:image:alt" content="CPM Calculator - Free Online Advertising Cost Calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fraud-Adjusted CPM: What Invalid Traffic Really Costs You">
+  <meta name="twitter:description" content="Invalid traffic inflates impression counts and hides your real CPM. Learn GIVT vs SIVT, the clean CPM formula, detection methods, and supply-chain defenses for 2026.">
+  <meta name="twitter:image" content="https://cpmcalc.org/images/blog-fraud-adjusted-cpm.webp">
+  <meta property="article:published_time" content="2026-12-08T00:00:00+08:00">
+  <meta property="article:modified_time" content="2026-12-08T00:00:00+08:00">
+  <meta property="article:author" content="https://cpmcalc.org/about/">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Fraud-Adjusted CPM: What Invalid Traffic Really Costs You",
+    "description": "Invalid traffic inflates impression counts and hides your real CPM. Learn GIVT vs SIVT, the clean CPM formula, detection methods, and supply-chain defenses for 2026.",
+    "url": "https://cpmcalc.org/blog/fraud-adjusted-cpm/",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CPM Calculator",
+      "url": "https://cpmcalc.org"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "CPM Calculator"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://cpmcalc.org/blog/fraud-adjusted-cpm/"
+    }
+  }
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://cpmcalc.org"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://cpmcalc.org/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Fraud-Adjusted CPM Guide",
+      "item": "https://cpmcalc.org/blog/fraud-adjusted-cpm/"
+    }
+  ]
+}
+</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N3SVWWKV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../../" class="logo"><span class="logo-icon">&#x1F4CA;</span> CPM Calculator</a>
+      <button class="mobile-toggle" onclick="document.querySelector('nav').classList.toggle('open')">&#9776;</button>
+      <nav>
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li class="has-dropdown">
+            <a href="../../calculators/youtube-cpm-calculator/">Calculators</a>
+            <ul class="dropdown-menu">
+              <li class="dropdown-label">Platform CPM</li>
+              <li><a href="../../calculators/youtube-cpm-calculator/">YouTube CPM Calculator</a></li>
+              <li><a href="../../calculators/tiktok-cpm-calculator/">TikTok CPM Calculator</a></li>
+              <li><a href="../../calculators/instagram-cpm-calculator/">Instagram CPM Calculator</a></li>
+              <li><a href="../../calculators/facebook-ads-cpm-calculator/">Facebook Ads CPM</a></li>
+              <li><a href="../../calculators/google-ads-cpm-calculator/">Google Ads CPM</a></li>
+              <li><a href="../../calculators/display-ads-cpm-calculator/">Display Ads CPM</a></li>
+              <li class="dropdown-divider"></li>
+              <li class="dropdown-label">Revenue &amp; Rates</li>
+              <li><a href="../../calculators/ecpm-calculator/">eCPM Calculator</a></li>
+              <li><a href="../../calculators/adsense-revenue-calculator/">AdSense Revenue</a></li>
+              <li><a href="../../calculators/sponsored-post-calculator/">Sponsored Post Rate</a></li>
+              <li><a href="../../calculators/influencer-rate-calculator/">Influencer Rate</a></li>
+              <li><a href="../../calculators/youtube-rpm-calculator/">YouTube RPM Calculator</a></li>
+              <li><a href="../../calculators/tiktok-rpm-calculator/">TikTok RPM Calculator</a></li>
+              <li class="dropdown-divider"></li>
+              <li class="dropdown-label">Converters</li>
+              <li><a href="../../calculators/cpm-to-cpc-converter/">CPM to CPC</a></li>
+              <li><a href="../../calculators/cpm-to-rpm-converter/">CPM to RPM</a></li>
+              <li><a href="../../calculators/batch-cpm-calculator/">Batch CPM Calculator</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="../../benchmarks/average-cpm-by-country/">Benchmarks</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../benchmarks/average-cpm-by-country/">CPM by Country</a></li>
+              <li><a href="../../benchmarks/youtube-cpm-by-niche/">YouTube CPM by Niche</a></li>
+              <li><a href="../../benchmarks/average-rpm-by-platform/">RPM by Platform</a></li>
+            </ul>
+          </li>
+          <li><a href="../" class="active">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../../blog/">Blog</a> &rsaquo; Fraud-Adjusted CPM</div>
+    <h1>Fraud-Adjusted CPM: Pricing Impressions After Invalid Traffic</h1>
+    <p>Bots and made-for-advertising sites do not just waste budget; they quietly deflate every metric you report. Here is how to strip invalid traffic out of your CPM and defend the buy.</p>
+  </section>
+
+  <div class="container" style="max-width:780px;padding-top:20px;">
+  <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:16px;">Published: Dec 8, 2026 &middot; Updated: Dec 8, 2026 &middot; 11 min read</p>
+</div>
+
+<div style="max-width:780px;margin:0 auto 24px;border-radius:var(--radius);overflow:hidden;">
+  <img src="/images/blog-fraud-adjusted-cpm.webp" alt="Fraud-adjusted CPM guide: removing invalid traffic from reported impressions" loading="lazy" width="1792" height="1024" style="width:100%;height:auto;display:block;">
+</div>
+
+  <main class="article-content">
+    <div class="toc">
+      <h4>Table of Contents</h4>
+      <ol>
+        <li><a href="#what-is-ivt">What Counts as Invalid Traffic</a></li>
+        <li><a href="#scale">How Much Invalid Traffic There Is</a></li>
+        <li><a href="#clean-cpm-formula">The Clean CPM Formula</a></li>
+        <li><a href="#true-cpm">Combining with Viewability: True CPM</a></li>
+        <li><a href="#supply-chain">Where Invalid Traffic Enters the Supply Chain</a></li>
+        <li><a href="#detection">How to Detect It</a></li>
+        <li><a href="#defenses">Buying Practices That Cut Exposure</a></li>
+        <li><a href="#publisher-side">The Publisher Side: Why MFA Sites Exist</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </div>
+
+    <p>Ad fraud rarely announces itself. A botnet does not send you an invoice; it simply generates impressions that get counted, billed, and reported as if they were people. The result is a CPM that looks normal on the dashboard while overstating how much real attention your budget bought. <strong>Fraud-adjusted CPM</strong> (also called clean CPM) restates your cost against impressions that passed an invalid-traffic filter, and the correction is usually larger than advertisers expect.</p>
+
+    <p>This guide covers the vocabulary (GIVT and SIVT), the arithmetic, the supply-chain mechanics, and the buying practices that reduce exposure. It is one of the three true-CPM adjustments on this site; the others are <a href="../../blog/viewable-cpm-guide/">viewability</a> and <a href="../../blog/gross-vs-net-cpm/">gross vs net fees</a>. The base formula lives in the <a href="../../blog/cpm-formula-how-it-works/">complete CPM guide</a>.</p>
+
+    <h2 id="what-is-ivt">What Counts as Invalid Traffic</h2>
+
+    <p>The Media Rating Council (MRC) and the industry define invalid traffic (IVT) as traffic that does not come from a real, willing user, or that is generated through deceptive means. Measurement vendors and standards bodies split it into two families:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Category</th>
+          <th>What it covers</th>
+          <th>Typical share</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>GIVT</strong> (General Invalid Traffic)</td>
+          <td>Traffic identified through routine filtration: known bots and spiders, declared crawlers, data-center IPs, pre-fetch and browser pre-rendering, and similar list-based detections</td>
+          <td>Larger and easier to filter</td>
+        </tr>
+        <tr>
+          <td><strong>SIVT</strong> (Sophisticated Invalid Traffic)</td>
+          <td>Traffic that requires advanced analysis to catch: botnets with real browsers, hijacked devices, click farms, domain and app spoofing, and coordinated manipulation</td>
+          <td>Smaller but more damaging</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Both categories are covered by MRC invalid-traffic guidelines and appear in the IAB Tech Lab's taxonomy work. In practice, platforms like Google filter GIVT automatically from billable metrics (AdSense and Google Ads report net of compliant GIVT filtration), while SIVT requires dedicated detection and remains the reason third-party verification exists.</p>
+
+    <p>A third, more recent category matters for display buys: <strong>made-for-advertising (MFA) sites</strong>. These are sites built primarily to monetize ad impressions rather than to serve readers: thin content, aggressive ad density, paid traffic sources, and rapid page-to-page click loops. The traffic may be human, so it is not classic "fraud," but the impressions carry almost no brand value and drag average CPM efficiency down. The scale is material: the ANA's programmatic benchmarking measured MFA exposure at 0.5% of spend in Q3 2025 and 1.1% by Q1 2026 among participating marketers, while its earlier $88B supply-chain audit attributed roughly 21% of measured impressions and 15% of media dollars to MFA sites. Industry attention has grown sharply since 2024, and major exchanges and platforms have added MFA definitions and exclusions.</p>
+
+    <h2 id="scale">How Much Invalid Traffic There Is</h2>
+
+    <p>Quoted fraud rates depend heavily on what is measured, by whom, and where:</p>
+
+    <ul>
+      <li><strong>Open-web programmatic display</strong> is the highest-risk environment because inventory passes through many intermediaries. Verification vendors commonly report combined GIVT and SIVT rates in the 5&ndash;15% range, with distressed long-tail inventory running worse.</li>
+      <li><strong>Walled gardens</strong> (Google, Meta, TikTok, Amazon) apply their own filtration before billing and publish reports net of at least general IVT, which typically keeps detectable rates lower. This does not make them fraud-free; it means the filtering happens upstream of your dashboard.</li>
+      <li><strong>Click-based fraud</strong> (click farms, click injection on mobile apps) inflates CTR as well as impressions, which distorts CPC and conversion metrics even when network-level filtration removes some of the traffic.</li>
+    </ul>
+
+    <p>The more useful comparison than any single fraud rate is <strong>unfiltered vs certified inventory</strong>, because it isolates what filtering is worth:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Measurement</th>
+          <th>Channel / scope</th>
+          <th>Result</th>
+          <th>Source &amp; period</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Blended IVT, unfiltered buys</td>
+          <td>US display + video</td>
+          <td><strong>9.96%</strong></td>
+          <td>TAG, 2023</td>
+        </tr>
+        <tr>
+          <td>IVT on certified channels</td>
+          <td>Same market</td>
+          <td><strong>&lt;1%</strong></td>
+          <td>TAG Certified, 2023</td>
+        </tr>
+        <tr>
+          <td>Fraud rate, non-optimized campaigns</td>
+          <td>Open-web display/video</td>
+          <td><strong>10.9%</strong></td>
+          <td>IAS, period ending Q4 2024</td>
+        </tr>
+        <tr>
+          <td>Fraud rate, optimized campaigns</td>
+          <td>Same inventory</td>
+          <td>0.6&ndash;0.7%</td>
+          <td>IAS, period ending Q4 2024</td>
+        </tr>
+        <tr>
+          <td>Mobile in-app IVT</td>
+          <td>Open programmatic app</td>
+          <td><strong>23%</strong> globally</td>
+          <td>Pixalate, Q1 2024</td>
+        </tr>
+        <tr>
+          <td>App without app-ads.txt</td>
+          <td>Mobile apps</td>
+          <td>78% higher IVT than apps with one</td>
+          <td>Pixalate, Q1 2024</td>
+        </tr>
+      </tbody>
+    </table>
+    <p style="font-size:0.85rem;color:var(--text-light);"><strong>Methodology note:</strong> these figures use different bases (impression-level flagged rates on tagged inventory for IAS and Pixalate; network-level blended rates for TAG) and should not be averaged into one number. Their consistent direction, however, is the point: measured IVT collapses when buys run through filtered or certified paths, and rises sharply in unmanaged mobile in-app supply.</p>
+
+    <div class="key-point">
+      <strong>Planning assumption:</strong> for open-web display, budget with a 5&ndash;15% IVT assumption unless your own verification says otherwise; for walled gardens, rely on platform-filtrated numbers but still monitor placement reports. Never use these ranges as a substitute for measurement on large buys; they exist to make unmeasured buys honest, not to replace verification.
+    </div>
+
+    <h2 id="clean-cpm-formula">The Clean CPM Formula</h2>
+
+    <p>If a share of impressions is invalid, the cost per valid impression rises by exactly that share. The clean CPM formula:</p>
+
+    <div class="formula-box">
+      Clean CPM = Total Cost &divide; (Total Impressions &times; (1 &minus; IVT Rate)) &times; 1,000
+    </div>
+
+    <p>Equivalently, when working from the reported CPM:</p>
+
+    <div class="formula-box">
+      Clean CPM = Reported CPM &divide; (1 &minus; IVT Rate)
+    </div>
+
+    <p>Worked example: $8,000 spend, 1,600,000 impressions, 10% IVT.</p>
+    <ul>
+      <li>Reported CPM = ($8,000 &divide; 1,600,000) &times; 1,000 = <strong>$5.00</strong></li>
+      <li>Valid impressions = 1,600,000 &times; 0.90 = 1,440,000</li>
+      <li>Clean CPM = $8,000 &divide; 1,440,000 &times; 1,000 = <strong>$5.56</strong></li>
+    </ul>
+
+    <p>How the adjustment scales at different IVT rates:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>IVT rate</th>
+          <th>Reported CPM $5.00 becomes</th>
+          <th>Uplift</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>5%</td>
+          <td>$5.26</td>
+          <td>+5.3%</td>
+        </tr>
+        <tr>
+          <td>8%</td>
+          <td>$5.43</td>
+          <td>+8.7%</td>
+        </tr>
+        <tr>
+          <td>10%</td>
+          <td>$5.56</td>
+          <td>+11.1%</td>
+        </tr>
+        <tr>
+          <td>15%</td>
+          <td>$5.88</td>
+          <td>+17.6%</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>The math looks modest at the single-campaign level. The real damage shows up in comparisons: two placements with identical reported CPMs can differ by 20% or more in clean CPM, and a $3 remnant placement with 15% IVT and 40% viewability is far more expensive per genuine impression than a $5 placement with 8% IVT and 70% viewability. That combined view is the next section.</p>
+
+    <h2 id="true-cpm">Combining with Viewability: True CPM</h2>
+
+    <p>Invalid traffic and viewability are independent problems: a bot can produce a "viewable" impression in an automated browser window, and a human who never scrolls produces a valid but unviewable impression. Applying both filters gives the strictest cost per opportunity-to-see:</p>
+
+    <div class="formula-box">
+      True CPM = Total Cost &divide; (Impressions &times; Viewability Rate &times; (1 &minus; IVT Rate)) &times; 1,000
+    </div>
+
+    <p>Example: $10,000 spend, 2,000,000 impressions, 70% viewability, 8% IVT.</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Adjustment</th>
+          <th>Calculation</th>
+          <th>Result</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Reported CPM</td>
+          <td>($10,000 &divide; 2,000,000) &times; 1,000</td>
+          <td>$5.00</td>
+        </tr>
+        <tr>
+          <td>Clean CPM only</td>
+          <td>$5.00 &divide; 0.92</td>
+          <td>$5.43</td>
+        </tr>
+        <tr>
+          <td>Viewable CPM only</td>
+          <td>$5.00 &divide; 0.70</td>
+          <td>$7.14</td>
+        </tr>
+        <tr>
+          <td>True CPM (both)</td>
+          <td>$10,000 &divide; (2,000,000 &times; 0.70 &times; 0.92) &times; 1,000</td>
+          <td>$7.76</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>The reported $5.00 CPM is really $7.76 per thousand impressions that were both valid and viewable, a 55% gap. Whether that matters for your campaign depends on the goal: for a brand campaign paying for attention, it matters enormously; for a direct-response campaign, the same problem shows up as inflated CPCs and depressed conversion rates, because clicks from invalid traffic almost never convert.</p>
+
+    <div class="calc-card" style="margin:24px auto 32px;">
+      <h3>True CPM Calculator</h3>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fgSpend">Media Spend ($)</label>
+          <input type="number" id="fgSpend" placeholder="e.g. 10000" min="0" step="1" value="10000">
+        </div>
+        <div class="form-group">
+          <label for="fgImpr">Impressions Served</label>
+          <input type="number" id="fgImpr" placeholder="e.g. 2000000" min="0" step="1" value="2000000">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fgView">Viewability Rate (%)</label>
+          <input type="number" id="fgView" placeholder="e.g. 70" min="0" max="100" step="0.1" value="70">
+        </div>
+        <div class="form-group">
+          <label for="fgIvt">Invalid Traffic Rate (%)</label>
+          <input type="number" id="fgIvt" placeholder="e.g. 8" min="0" max="100" step="0.1" value="8">
+        </div>
+      </div>
+      <button class="btn btn-block" onclick="calculateFraudTrueCPM()">Calculate True CPM</button>
+      <div class="result-box" id="fgResultBox">
+        <div class="result-value" id="fgResultValue">$0.00</div>
+        <div class="result-label">Cost per valid, viewable impression, expressed as CPM</div>
+        <div class="result-breakdown" id="fgResultBreakdown"></div>
+      </div>
+    </div>
+
+    <script>
+    function calculateFraudTrueCPM() {
+      var fmt = function (v) { return '$' + (isFinite(v) ? v.toFixed(2) : '0.00'); };
+      var num = function (id) { var v = parseFloat(document.getElementById(id).value); return isFinite(v) && v > 0 ? v : 0; };
+      var spend = num('fgSpend'), impr = num('fgImpr');
+      var view = Math.min(num('fgView') / 100, 1), ivt = Math.min(num('fgIvt') / 100, 0.99);
+      var box = document.getElementById('fgResultBox');
+      var value = document.getElementById('fgResultValue');
+      var out = document.getElementById('fgResultBreakdown');
+      if (!spend || !impr) {
+        value.textContent = 'Enter spend and impressions';
+        out.innerHTML = '';
+        box.classList.add('show');
+        return;
+      }
+      var reported = spend / impr * 1000;
+      var clean = view === 0 ? 0 : spend / (impr * (1 - ivt)) * 1000;
+      var viewable = view === 0 ? 0 : spend / (impr * view) * 1000;
+      var qualified = impr * view * (1 - ivt);
+      var trueCpm = qualified > 0 ? spend / qualified * 1000 : 0;
+      var premium = reported > 0 ? (trueCpm / reported - 1) * 100 : 0;
+      var wasted = spend * (1 - (qualified / impr));
+      value.textContent = fmt(trueCpm);
+      out.innerHTML =
+        '<div>Reported CPM: <strong>' + fmt(reported) + '</strong></div>' +
+        '<div>Clean CPM (IVT only): <strong>' + fmt(clean) + '</strong></div>' +
+        '<div>Viewable CPM (viewability only): <strong>' + fmt(viewable) + '</strong></div>' +
+        '<div>Valid and viewable impressions: <strong>' + Math.round(qualified).toLocaleString('en-US') + '</strong> of ' + Math.round(impr).toLocaleString('en-US') + ' served</div>' +
+        '<div>True CPM premium over reported: <strong>+' + premium.toFixed(1) + '%</strong></div>' +
+        '<div>Spend behind impressions that were not both valid and viewable: <strong>' + fmt(wasted) + '</strong></div>';
+      box.classList.add('show');
+    }
+    </script>
+
+    <h2 id="supply-chain">Where Invalid Traffic Enters the Supply Chain</h2>
+
+    <p>Understanding the entry points helps you write better buying rules:</p>
+
+    <ul>
+      <li><strong>Domain spoofing:</strong> a low-quality site masquerades as a premium domain in the bid request, so buyers pay premium CPMs for inventory that is not what it claims to be. Supply-chain transparency tools (sellers.json, supply chain object in OpenRTB) exist specifically to expose this.</li>
+      <li><strong>App spoofing and hidden placements:</strong> mobile inventory misrepresented as premium apps, or ads rendered invisibly inside other apps.</li>
+      <li><strong>Pixel stuffing and ad stacking:</strong> multiple ads rendered in a single 1&times;1 pixel or stacked behind each other so only the top ad is visible while several impressions are billed.</li>
+      <li><strong>Click farms and engagement manipulation:</strong> real humans (or device farms) paid to click or watch, generating "valid" traffic with worthless intent.</li>
+      <li><strong>MFA sites with purchased traffic:</strong> pages engineered for ad density and filled with paid or arbitraged traffic; every metric looks human, and none of it is valuable to an advertiser.</li>
+      <li><strong>Malicious browser extensions and ad injectors:</strong> software that rewrites page ads or injects hidden inventory into otherwise legitimate sessions.</li>
+    </ul>
+
+    <h2 id="detection">How to Detect It</h2>
+
+    <p>Detection happens at three layers, and mature buying programs use all three:</p>
+
+    <ol>
+      <li><strong>Platform filtration and reporting.</strong> Google Ads/AdSense and other walled gardens filter compliant GIVT before billing and expose invalid-traffic reporting in some products. This is table stakes, not full coverage.</li>
+      <li><strong>Third-party verification.</strong> MRC-accredited vendors such as DoubleVerify, Integral Ad Science (IAS), and HUMAN measure IVT independently by wrapping tags around creatives and analyzing each impression's signals. On open-web programmatic buys, independent verification should be a contract requirement.</li>
+      <li><strong>Your own anomaly review.</strong> Behaviors that deserve investigation in every monthly review: CTRs far below probable human baseline (e.g., 0.01%) <em>or</em> implausibly high (e.g., 20&ndash;30%); conversions concentrated on a handful of domains you cannot identify; suspiciously steady hourly impression patterns; and placement reports filled with sites you have never heard of and cannot visit as a normal reader.</li>
+    </ol>
+
+    <div class="key-point">
+      <strong>Transparency files are your friend:</strong> check that domains you buy publish ads.txt authorizing their sellers, that the sellers appear in sellers.json, and that the supply chain object in bid requests matches the seller actually invoicing you. Supply-path optimization (buying through shorter, verified paths) removes whole categories of spoofing risk before a single impression is served.
+    </div>
+
+    <h2 id="defenses">Buying Practices That Cut Exposure</h2>
+
+    <ol>
+      <li><strong>Prefer curated, verified paths over the raw open exchange.</strong> Private marketplaces, curated deals, and platform-native inventory have clearer chains of custody than unbranded open-auction supply.</li>
+      <li><strong>Use allowlists for brand-sensitive buys.</strong> An inclusion list of domains or apps you have reviewed is the single strongest anti-fraud control, at the cost of reduced scale.</li>
+      <li><strong>Exclude MFA inventory explicitly.</strong> Ask your DSP or exchange how it classifies MFA sites, and add the classification as an exclusion; do not rely on the seller's own brand-safety defaults.</li>
+      <li><strong>Require verification tags and reporting access.</strong> If independent measurement cannot run, you cannot audit the buy, and the clean CPM is unknowable by construction.</li>
+      <li><strong>Put remediation in the contract.</strong> Clauses that allow clawbacks, makegoods, or cancellation when verified IVT exceeds an agreed threshold convert detection into leverage.</li>
+      <li><strong>Pay attention to what happens after the click.</strong> Invalid traffic almost never converts; when a campaign's funnel collapses between click and conversion, check the click quality before blaming the landing page.</li>
+    </ol>
+
+    <h3>How the money comes back: refunds, make-goods, and clawbacks</h3>
+
+    <p>Deductions for invalid traffic are not automatic beyond general filtration; they arrive through specific mechanisms, and if you do not know which applies to your buy, the default recovery is zero:</p>
+
+    <ul>
+      <li><strong>Automatic GIVT filtration:</strong> platforms such as Google Ads and AdSense exclude compliant general invalid traffic from billing before you ever see the number. This is the baseline layer.</li>
+      <li><strong>IVT refunds:</strong> for Display &amp; Video 360, Google documents that exchange partners refund detected IVT, which surfaces as an adjustment line on settlement reports rather than as a dashboard metric. Check the adjustment line, not the campaign report, when reconciling.</li>
+      <li><strong>Post-impression detection windows:</strong> some channels reserve a window (Amazon Ads discloses a 30-day post-impression window in its traffic-validation terms) to detect and bill back invalid traffic after delivery.</li>
+      <li><strong>Contractual clawbacks and make-goods:</strong> programmatic insertion orders typically name a controlling measurement vendor and a discrepancy tolerance (10% is the widely used reconciliation trigger); a traffic-quality warranty with a maximum SIVT rate and a stated lookback window converts vendor detection into a refund or replacement impressions. Clawback-style reports that provide hash-signed evidence of invalid impressions, such as Pixalate's since November 2025 with up to a 12-month lookback, exist to make those claims defensible.</li>
+      <li><strong>Publisher withholding:</strong> on the sell side, ad networks can withhold a publisher's earnings for invalid activity, up to the prior 60 days of earnings on AdSense; if you operate a site, monitor for invalid-traffic warnings as seriously as an account suspension.</li>
+    </ul>
+
+    <h2 id="publisher-side">The Publisher Side: Why MFA Sites Exist</h2>
+
+    <p>If you monetize a site, the fraud lens flips: inflated CPMs and RPMs on MFA-style content are a business model, not an accident. Pages engineered to cycle readers through many viewable ad slots can report impressive RPMs precisely because they prioritize impression volume over audience value. That model is exactly what buyers are now filtering out, which means short-term RPM spikes on low-intent inventory tend to be followed by demand evaporation and platform enforcement. For publishers, the durable CPM strategy is the same as the advertiser's counter-strategy: real audiences, real viewability, and transparent inventory.</p>
+
+    <p>If your RPM looks abnormally high relative to your niche benchmarks, compare it against the <a href="../../benchmarks/average-cpm-by-country/">country-level CPM benchmarks</a> and the <a href="../../benchmarks/average-rpm-by-platform/">RPM by platform data</a>; a large unexplained gap is a demand-quality signal worth investigating, not a trophy.</p>
+
+    <h2 id="faq">FAQ</h2>
+
+    <h3>What is the difference between clean CPM and fraud-adjusted CPM?</h3>
+    <p>Nothing. Both terms describe the same calculation: reported cost divided by impressions after removing the invalid share. "Fraud-adjusted" emphasizes the cause of the adjustment; "clean" emphasizes the resulting number.</p>
+
+    <h3>What IVT rate should I assume for programmatic display?</h3>
+    <p>A 5&ndash;15% planning range is realistic for open-web programmatic, with the upper half applying to long-tail and unvetted inventory. Walled gardens filter before billing, so their reported numbers are already lower. On significant buys, replace assumptions with MRC-accredited measurement.</p>
+
+    <h3>Does Google Ads already remove invalid traffic from CPM?</h3>
+    <p>Google filters compliant general invalid traffic before billing and reports some products net of that filtration, but sophisticated invalid traffic requires ongoing analysis and independent verification is still recommended for open-web buys. Treat platform filtration as a first layer, not the whole defense.</p>
+
+    <h3>Can invalid traffic look viewable?</h3>
+    <p>Yes. Viewability is measured by rendering conditions (pixels on screen, duration), and automated browsers can satisfy those conditions. That is why the true-CPM formula applies both adjustments multiplicatively rather than choosing one.</p>
+
+    <h3>How do I calculate clean CPM in a spreadsheet?</h3>
+    <p>If cost is in A1, impressions in A2, and the IVT rate in A3 (as a decimal), the formula is =A1/(A2*(1-A3))*1000. Combine with a viewability cell by multiplying another (1 &minus; unviewable share) term in the denominator.</p>
+
+    <div style="font-size:0.85rem;color:var(--text-light);margin-top:32px;padding:16px;background:#f8f9fa;border-radius:var(--radius);border-left:3px solid var(--primary);">
+      <strong>Sources &amp; methodology notes:</strong>
+      <ul style="margin:8px 0 0 18px;">
+        <li>Media Rating Council (MRC). Invalid traffic detection and filtration guidelines, including GIVT and SIVT definitions and accreditation criteria. <a href="https://www.mediaRatingcouncil.org/" target="_blank" rel="nofollow noopener noreferrer">https://www.mediaRatingcouncil.org/</a></li>
+        <li>IAB Tech Lab. Standards library covering ads.txt, sellers.json, OpenRTB supply-chain transparency, and the IVT taxonomy. <a href="https://iabtechlab.com/standards/" target="_blank" rel="nofollow noopener noreferrer">https://iabtechlab.com/standards/</a></li>
+        <li>IAB. Measurement guidelines hub. <a href="https://www.iab.com/guidelines/" target="_blank" rel="nofollow noopener noreferrer">https://www.iab.com/guidelines/</a></li>
+        <li>Association of National Advertisers (ANA). Programmatic supply-chain transparency research documenting how much open-web programmatic spend fails to reach consumers, plus MFA exposure benchmarks (Q3 2025: 0.5% of spend; Q1 2026: 1.1%). <a href="https://www.ana.net/media" target="_blank" rel="nofollow noopener noreferrer">https://www.ana.net/media</a></li>
+        <li>Trustworthy Accountability Group (TAG). Invalid traffic report, 2023: blended 9.96% IVT on unfiltered buys versus under 1% on TAG-certified channels.</li>
+        <li>Integral Ad Science (IAS). Fraud-rate reporting for the period ending Q4 2024 (10.9% non-optimized vs 0.6&ndash;0.7% optimized); 21st Media Quality Report (July 2026) for viewability and IVT context.</li>
+        <li>Pixalate. Internet Evidence Gathering, Q1 2024 (23% mobile in-app IVT globally; 78% higher IVT on apps without app-ads.txt); Clawback reporting, November 2025 (41 IVT types, up to 12-month lookback).</li>
+        <li>DoubleVerify. CTV fraud analysis (May 2026) and AI-crawler IVT reporting (January 2025).</li>
+        <li>Google. Display &amp; Video 360 invalid traffic refund documentation (<a href="https://support.google.com/displayvideo/answer/7556661" target="_blank" rel="nofollow noopener noreferrer">https://support.google.com/displayvideo/answer/7556661</a>) and AdSense invalid traffic policy, including the prior-60-days withholding provision (<a href="https://support.google.com/adsense/answer/57153" target="_blank" rel="nofollow noopener noreferrer">https://support.google.com/adsense/answer/57153</a>).</li>
+        <li><strong>Planning assumptions:</strong> the 5&ndash;15% IVT range is an industry planning assumption drawn from verification-vendor benchmarks, not a measured constant for any specific buy. Actual rates vary by channel, format, and supply path; use your own MRC-accredited verification data where available.</li>
+      </ul>
+    </div>
+
+    <div class="related-links">
+      <h3>Related Tools &amp; Articles</h3>
+      <ul>
+        <li><a href="../../blog/cpm-formula-how-it-works/">CPM Formula: The Complete Guide</a></li>
+        <li><a href="../../blog/viewable-cpm-guide/">Viewable CPM: What You Paid for Seen Impressions</a></li>
+        <li><a href="../../blog/gross-vs-net-cpm/">Gross vs Net CPM</a></li>
+        <li><a href="../../calculators/display-ads-cpm-calculator/">Display Ads CPM Calculator</a></li>
+        <li><a href="../../calculators/ecpm-calculator/">eCPM Calculator</a></li>
+        <li><a href="../../benchmarks/average-cpm-by-country/">Average CPM by Country 2026</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>CPM Calculator</h4>
+        <p style="font-size:0.88rem;margin-bottom:10px;">Free online tools for calculating and optimizing advertising costs.</p>
+        <p style="font-size:0.88rem;margin-bottom:10px;"><a href="mailto:contact@cpmcalc.org" style="color:var(--primary);">contact@cpmcalc.org</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="../../calculators/youtube-cpm-calculator/">YouTube CPM Calculator</a></li>
+          <li><a href="../../calculators/tiktok-cpm-calculator/">TikTok CPM Calculator</a></li>
+          <li><a href="../../calculators/ecpm-calculator/">eCPM Calculator</a></li>
+          <li><a href="../../calculators/cpm-to-cpc-converter/">CPM to CPC Converter</a></li>
+          <li><a href="../../calculators/adsense-revenue-calculator/">AdSense Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Benchmarks</h4>
+        <ul>
+          <li><a href="../../benchmarks/average-cpm-by-country/">CPM by Country</a></li>
+          <li><a href="../../benchmarks/youtube-cpm-by-niche/">YouTube CPM by Niche</a></li>
+          <li><a href="../../benchmarks/average-rpm-by-platform/">RPM by Platform</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="../../blog/cpm-formula-how-it-works/">CPM Formula Guide</a></li>
+          <li><a href="../../blog/viewable-cpm-guide/">Viewable CPM Guide</a></li>
+          <li><a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM</a></li>
+          <li><a href="../../blog/gross-vs-net-cpm/">Gross vs Net CPM</a></li>
+          <li><a href="../../about/">About Us</a></li>
+          <li><a href="../../contact/">Contact</a></li>
+          <li><a href="../../privacy/">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CPM Calculator. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="../../about/">About</a>
+        <a href="../../contact/">Contact</a>
+        <a href="../../privacy/">Privacy</a>
+      </div>
+    </div>
+  </footer>
+<script>
+document.querySelectorAll('.has-dropdown > a').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    if (window.innerWidth <= 768) {
+      if (!this.parentElement.classList.contains('open')) {
+        e.preventDefault();
+        this.parentElement.classList.add('open');
+      }
+    }
+  });
+});
+</script>
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:20px;z-index:9999;box-shadow:0 -2px 10px rgba(0,0,0,0.2);">
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;">
+    <p style="margin:0;flex:1;font-size:0.9rem;line-height:1.5;">
+      We use cookies to improve your experience. By continuing to use this site, you agree to our use of cookies.
+      <a href="/privacy/" style="color:#4a9eff;text-decoration:underline;">Learn more</a>
+    </p>
+    <div style="display:flex;gap:10px;flex-shrink:0;">
+      <button onclick="acceptCookies()" style="background:#4a9eff;color:#fff;border:none;padding:10px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:0.9rem;">Accept</button>
+      <button onclick="declineCookies()" style="background:transparent;color:#fff;border:1px solid #fff;padding:10px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:0.9rem;">Decline</button>
+    </div>
+  </div>
+</div>
+<script>
+function acceptCookies(){localStorage.setItem('cookie_consent','accepted');document.getElementById('cookie-banner').style.display='none';}
+function declineCookies(){localStorage.setItem('cookie_consent','declined');document.getElementById('cookie-banner').style.display='none';}
+if(!localStorage.getItem('cookie_consent')){document.getElementById('cookie-banner').style.display='block';}
+</script>
+</body>
+</html>

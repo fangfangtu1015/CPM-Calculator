@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%230f172a'/%3E%3Crect x='18' y='55' width='16' height='30' rx='3' fill='%232563eb'/%3E%3Crect x='42' y='35' width='16' height='50' rx='3' fill='%232563eb'/%3E%3Crect x='66' y='15' width='16' height='70' rx='3' fill='%232563eb'/%3E%3C/svg%3E">
+  <title>Gross vs Net CPM: Read Fee Structures Before You Compare Bids</title>
+  <meta name="description" content="Gross CPM includes agency and platform fees; net CPM is pure media cost. Learn the conversion formulas, where each number appears, and how to normalize bids fairly.">
+  <link rel="canonical" href="https://cpmcalc.org/blog/gross-vs-net-cpm/">
+  <meta property="og:title" content="Gross vs Net CPM: Read Fee Structures Before You Compare Bids">
+  <meta property="og:description" content="Gross CPM includes agency and platform fees; net CPM is pure media cost. Learn the conversion formulas, where each number appears, and how to normalize bids fairly.">
+  <meta property="og:url" content="https://cpmcalc.org/blog/gross-vs-net-cpm/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="CPM Calculator">
+  <meta property="og:image" content="https://cpmcalc.org/images/blog-gross-vs-net-cpm.webp">
+  <meta property="og:image:alt" content="CPM Calculator - Free Online Advertising Cost Calculator">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gross vs Net CPM: Read Fee Structures Before You Compare Bids">
+  <meta name="twitter:description" content="Gross CPM includes agency and platform fees; net CPM is pure media cost. Learn the conversion formulas, where each number appears, and how to normalize bids fairly.">
+  <meta name="twitter:image" content="https://cpmcalc.org/images/blog-gross-vs-net-cpm.webp">
+  <meta property="article:published_time" content="2026-12-08T00:00:00+08:00">
+  <meta property="article:modified_time" content="2026-12-08T00:00:00+08:00">
+  <meta property="article:author" content="https://cpmcalc.org/about/">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Gross vs Net CPM: Read Fee Structures Before You Compare Bids",
+    "description": "Gross CPM includes agency and platform fees; net CPM is pure media cost. Learn the conversion formulas, where each number appears, and how to normalize bids fairly.",
+    "url": "https://cpmcalc.org/blog/gross-vs-net-cpm/",
+    "datePublished": "2026-12-08",
+    "dateModified": "2026-12-08",
+    "publisher": {
+      "@type": "Organization",
+      "name": "CPM Calculator",
+      "url": "https://cpmcalc.org"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "CPM Calculator"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://cpmcalc.org/blog/gross-vs-net-cpm/"
+    }
+  }
+  </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://cpmcalc.org"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://cpmcalc.org/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Gross vs Net CPM Guide",
+      "item": "https://cpmcalc.org/blog/gross-vs-net-cpm/"
+    }
+  ]
+}
+</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N3SVWWKV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="../../" class="logo"><span class="logo-icon">&#x1F4CA;</span> CPM Calculator</a>
+      <button class="mobile-toggle" onclick="document.querySelector('nav').classList.toggle('open')">&#9776;</button>
+      <nav>
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li class="has-dropdown">
+            <a href="../../calculators/youtube-cpm-calculator/">Calculators</a>
+            <ul class="dropdown-menu">
+              <li class="dropdown-label">Platform CPM</li>
+              <li><a href="../../calculators/youtube-cpm-calculator/">YouTube CPM Calculator</a></li>
+              <li><a href="../../calculators/tiktok-cpm-calculator/">TikTok CPM Calculator</a></li>
+              <li><a href="../../calculators/instagram-cpm-calculator/">Instagram CPM Calculator</a></li>
+              <li><a href="../../calculators/facebook-ads-cpm-calculator/">Facebook Ads CPM</a></li>
+              <li><a href="../../calculators/google-ads-cpm-calculator/">Google Ads CPM</a></li>
+              <li><a href="../../calculators/display-ads-cpm-calculator/">Display Ads CPM</a></li>
+              <li class="dropdown-divider"></li>
+              <li class="dropdown-label">Revenue &amp; Rates</li>
+              <li><a href="../../calculators/ecpm-calculator/">eCPM Calculator</a></li>
+              <li><a href="../../calculators/adsense-revenue-calculator/">AdSense Revenue</a></li>
+              <li><a href="../../calculators/sponsored-post-calculator/">Sponsored Post Rate</a></li>
+              <li><a href="../../calculators/influencer-rate-calculator/">Influencer Rate</a></li>
+              <li><a href="../../calculators/youtube-rpm-calculator/">YouTube RPM Calculator</a></li>
+              <li><a href="../../calculators/tiktok-rpm-calculator/">TikTok RPM Calculator</a></li>
+              <li class="dropdown-divider"></li>
+              <li class="dropdown-label">Converters</li>
+              <li><a href="../../calculators/cpm-to-cpc-converter/">CPM to CPC</a></li>
+              <li><a href="../../calculators/cpm-to-rpm-converter/">CPM to RPM</a></li>
+              <li><a href="../../calculators/batch-cpm-calculator/">Batch CPM Calculator</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="../../benchmarks/average-cpm-by-country/">Benchmarks</a>
+            <ul class="dropdown-menu">
+              <li><a href="../../benchmarks/average-cpm-by-country/">CPM by Country</a></li>
+              <li><a href="../../benchmarks/youtube-cpm-by-niche/">YouTube CPM by Niche</a></li>
+              <li><a href="../../benchmarks/average-rpm-by-platform/">RPM by Platform</a></li>
+            </ul>
+          </li>
+          <li><a href="../" class="active">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="breadcrumb"><a href="../../">Home</a> &rsaquo; <a href="../../blog/">Blog</a> &rsaquo; Gross vs Net CPM</div>
+    <h1>Gross vs Net CPM: Which Number Are You Actually Comparing?</h1>
+    <p>One proposal quotes a $10 CPM, another $8, and the cheaper one turns out to cost more. The difference is fee layers. This guide shows how to convert between gross and net, where each number lives, and how to normalize bids before you sign.</p>
+  </section>
+
+  <div class="container" style="max-width:780px;padding-top:20px;">
+  <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:16px;">Published: Dec 8, 2026 &middot; Updated: Dec 8, 2026 &middot; 9 min read</p>
+</div>
+
+<div style="max-width:780px;margin:0 auto 24px;border-radius:var(--radius);overflow:hidden;">
+  <img src="/images/blog-gross-vs-net-cpm.webp" alt="Gross vs net CPM guide: fee layers between invoice and publisher" loading="lazy" width="1792" height="1024" style="width:100%;height:auto;display:block;">
+</div>
+
+  <main class="article-content">
+    <div class="toc">
+      <h4>Table of Contents</h4>
+      <ol>
+        <li><a href="#definitions">What Gross and Net CPM Mean</a></li>
+        <li><a href="#history">Why Two Numbers Exist: The Commission Legacy</a></li>
+        <li><a href="#formulas">Converting Between Gross and Net</a></li>
+        <li><a href="#worked-examples">Worked Examples</a></li>
+        <li><a href="#where-numbers-live">Where Each Number Appears</a></li>
+        <li><a href="#programmatic">The Programmatic Supply Chain</a></li>
+        <li><a href="#normalize">How to Normalize Bids Before You Compare</a></li>
+        <li><a href="#checklist">Contract Checklist</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </div>
+
+    <p>Two media proposals land on your desk. One quotes a $10.00 CPM, the other an $8.00 CPM. The second looks like a 20% saving until you read the fee schedules: the $10 quote is gross and already includes everything, while the $8 quote is net of a 15% agency commission plus a technology fee. At the invoice line, the $8 option costs more per thousand impressions than the $10 one.</p>
+
+    <p>This is the most common quiet error in media buying: comparing a <strong>gross CPM</strong> against a <strong>net CPM</strong> and calling the difference a saving. This guide defines both, gives the conversion formulas, shows where each number appears in platform reporting and contracts, and provides a normalization procedure you can apply to every bid before comparing. It complements the other true-CPM adjustments on this site: <a href="../../blog/viewable-cpm-guide/">viewability</a> and <a href="../../blog/fraud-adjusted-cpm/">invalid traffic</a>.</p>
+
+    <h2 id="definitions">What Gross and Net CPM Mean</h2>
+
+    <p>The terms describe the same thousand impressions priced at different points in the money flow:</p>
+
+    <ul>
+      <li><strong>Net CPM</strong> is the media cost that reaches the inventory seller. It is the price of the attention itself, before any agency commission, buying-desk fee, technology fee, or verification cost. When a publisher's rate card says "$8 net," the publisher receives $8 per thousand impressions served.</li>
+      <li><strong>Gross CPM</strong> is what the advertiser is invoiced per thousand impressions, including the fees layered on top of the net media cost: agency commission, trading-desk or DSP fees, data costs, ad verification, and sometimes production or ad-ops charges.</li>
+    </ul>
+
+    <p>A useful sanity rule: <strong>gross CPM is always higher than net CPM for the same inventory</strong>, and the gap is the total take rate of everything between the advertiser's bank account and the publisher's. When someone quotes a "CPM" without saying which side it is on, assume nothing and ask.</p>
+
+    <div class="key-point">
+      <strong>Why both numbers matter:</strong> net CPM tells you what the inventory is actually costing in the market and is the right input for benchmarking against <a href="../../benchmarks/average-cpm-by-country/">published CPM benchmarks</a> (which are media-side figures). Gross CPM tells you what the campaign costs your business and is the right input for budget planning and channel comparison. Reporting one while budgeting with the other guarantees confusion.
+    </div>
+
+    <h2 id="history">Why Two Numbers Exist: The Commission Legacy</h2>
+
+    <p>The gross/net split is a relic of the commission era. For most of advertising history, agencies were paid a standard 15% commission on media spend, billed as part of a gross rate: the agency bought at the net rate and invoiced the client at net plus 15%, keeping the difference as revenue. Print, out-of-home, TV, and early digital all ran on this structure, which is why "gross-up" and "net rate" became standard vocabulary in insertion orders.</p>
+
+    <p>Modern agency compensation has diversified well beyond the fixed commission: percentage-of-spend fees at various rates, flat retainers, hourly rates, performance bonuses, and principal-based buying models where the agency or trading desk buys inventory as principal and resells it, with margin embedded rather than disclosed as a commission. Each model changes where the gross/net boundary sits, but the underlying question never changes: <strong>for every dollar the advertiser approves, how much reaches the consumer-facing inventory?</strong> The ANA's programmatic transparency research exists precisely because, in complex supply chains, that fraction can be surprisingly low.</p>
+
+    <h2 id="formulas">Converting Between Gross and Net</h2>
+
+    <p>The conversion is simple arithmetic, but the direction matters. If the total fee layer is expressed as a percentage <em>c</em> of the gross invoice (the usual convention for commission and take rates):</p>
+
+    <div class="formula-box">
+      Gross CPM = Net CPM &divide; (1 &minus; c)
+    </div>
+
+    <div class="formula-box">
+      Net CPM = Gross CPM &times; (1 &minus; c)
+    </div>
+
+    <p>At common fee levels:</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Fee layer (c)</th>
+          <th>Net CPM $8.00 grosses up to</th>
+          <th>Gross CPM $10.00 nets down to</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>10%</td>
+          <td>$8.89</td>
+          <td>$9.00</td>
+        </tr>
+        <tr>
+          <td>15% (classic commission)</td>
+          <td>$9.41</td>
+          <td>$8.50</td>
+        </tr>
+        <tr>
+          <td>20%</td>
+          <td>$10.00</td>
+          <td>$8.00</td>
+        </tr>
+        <tr>
+          <td>30% (programmatic all-in)</td>
+          <td>$11.43</td>
+          <td>$7.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>Notice the asymmetry: a 15% fee does not mean "gross is 15% above net." It means the fee is 15% of the gross, which is a 17.6% markup on the net ($9.41 versus $8.00). Quoting conventions differ across contracts, which is exactly why you should always do the arithmetic from the invoice side rather than trusting a percentage label.</p>
+
+    <h2 id="worked-examples">Worked Examples</h2>
+
+    <h3>Example 1: The Classic 15% Gross-Up</h3>
+    <p>A publisher offers inventory at an $8.50 net CPM. Your agency bills on a 15% commission against gross.</p>
+    <div class="formula-box">
+      Gross CPM = $8.50 &divide; (1 &minus; 0.15) = $10.00
+    </div>
+    <p>The campaign's fully loaded media cost is $10.00 per thousand impressions; the agency retains $1.50 per thousand. A competing proposal quoting a $10.00 gross CPM buys you the same $8.50 net inventory at the same total cost; the proposals are identical despite looking different.</p>
+
+    <h3>Example 2: The Fee Stack That Reverses a Comparison</h3>
+    <p>Proposal A: $10.00 gross CPM, all fees included. Proposal B: $8.00 net media CPM, plus 15% agency commission plus a 5% technology fee, both charged on gross.</p>
+    <ul>
+      <li>Proposal A all-in CPM: <strong>$10.00</strong></li>
+      <li>Proposal B all-in: $8.00 &divide; (0.85 &times; 0.95) = $8.00 &divide; 0.8075 = <strong>$9.91</strong></li>
+    </ul>
+    <p>Close but B is slightly cheaper, representing a 1% saving, not the 20% the headline suggested. Now add a $0.40 verification cost per thousand that only Proposal A includes:</p>
+    <ul>
+      <li>Proposal A: $10.00 (verification included)</li>
+      <li>Proposal B: $9.91 + $0.40 verification = <strong>$10.31</strong></li>
+    </ul>
+    <p>The "20% cheaper" proposal is actually 3% more expensive once every layer is counted. This pattern repeats in real negotiations; the fix is the normalization procedure below, not sharper intuition.</p>
+
+    <h3>Example 3: Planning a Budget from a Gross CPM</h3>
+    <p>You have $50,000 to spend and a quote of $12.50 gross CPM. Planned impressions = ($50,000 &divide; $12.50) &times; 1,000 = 4,000,000. If you re-quote in net terms at 15% commission, the net CPM is $10.63 and the same budget still buys the same 4,000,000 impressions; the gross/net distinction changes the paper trail, not the delivered impressions. What changes delivery is the mix of fees included in each quote, which is why the all-in number must anchor the plan.</p>
+
+    <h2 id="where-numbers-live">Where Each Number Appears</h2>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Source</th>
+          <th>What it reports</th>
+          <th>Treat as</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Platform dashboards (Google Ads, Meta, TikTok)</td>
+          <td>Media spend inside that platform's auction; no agency, data, or verification fees</td>
+          <td>Net-side media CPM</td>
+        </tr>
+        <tr>
+          <td>Publisher rate cards</td>
+          <td>Quoted rates, usually gross of agency commission but sometimes net</td>
+          <td>Unclear by default; verify in the IO</td>
+        </tr>
+        <tr>
+          <td>DSP reports</td>
+          <td>Media CPM plus separately billed tech/data fees</td>
+          <td>Net + partial fees; add platform costs</td>
+        </tr>
+        <tr>
+          <td>Agency invoices</td>
+          <td>Media plus commission and fee lines</td>
+          <td>Gross by construction</td>
+        </tr>
+        <tr>
+          <td>Industry benchmarks (e.g., our country tables)</td>
+          <td>Advertiser-side platform averages, media only</td>
+          <td>Media CPM for like-for-like comparison</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>The practical hazard is mixing rows. Dividing platform spend by platform impressions gives a media CPM; comparing that against an agency's gross invoice CPM will make the agency look expensive, and comparing an agency's net media line against a published benchmark will make it look clairvoyant. Pick a layer, state it, and convert every other number into it before judging.</p>
+
+    <h2 id="programmatic">The Programmatic Supply Chain</h2>
+
+    <p>Programmatic buying multiplies the fee layers: the advertiser pays a DSP, which pays an exchange or SSP, which pays the publisher, and data providers, verification vendors, and sometimes trading desks insert themselves along the way. Each intermediary takes a fee, so the gross CPM paid by the advertiser and the net CPM received by the publisher can diverge dramatically. The ANA's programmatic transparency studies have repeatedly found that a large share of open-web programmatic spend never reaches consumer-facing media, with one benchmark finding less than half of spend reaching consumers.</p>
+
+    <p>For a buyer, the practical consequence is that programmatic quotes must be evaluated at the all-in level. A DSP quoting a $5.00 media CPM with a 15% platform fee, a data cost of $0.50 per thousand, and $0.15 verification already sits at approximately $6.40 all-in before any trading-desk margin. Against that, a $6.50 fixed-rate direct deal with everything included is competitive, not expensive, and a $6.00 CPM from an opaque intermediary may hide fees that emerge only at reconciliation.</p>
+
+    <div class="key-point">
+      <strong>Rule of thumb:</strong> never compare a media CPM against an all-in CPM. Convert every option to its all-in gross CPM per thousand delivered impressions, then compare. If a seller cannot or will not break out fees, treat the opacity itself as a cost.
+    </div>
+
+    <h2 id="normalize">How to Normalize Bids Before You Compare</h2>
+
+    <ol>
+      <li><strong>Collect every cost line</strong> for each proposal: media, agency commission, DSP/exchange fees, data, verification, ad ops, and any production charge that scales with impressions.</li>
+      <li><strong>Convert all lines to a per-thousand-impression basis.</strong> Flat monthly fees need an impression assumption to convert: divide the fee by expected impressions and multiply by 1,000.</li>
+      <li><strong>Sum to an all-in CPM.</strong> This is the gross CPM in the true sense, regardless of what each seller calls it.</li>
+      <li><strong>Adjust the denominator for quality</strong> where measured: multiply delivered impressions by viewability rate and (1 &minus; IVT rate) to get comparable impression quality, as described in our <a href="../../blog/viewable-cpm-guide/">viewable CPM</a> and <a href="../../blog/fraud-adjusted-cpm/">fraud-adjusted CPM</a> guides. An all-in CPM per valid, viewable impression is the only number that compares different buying paths fairly.</li>
+      <li><strong>Document the layer you report</strong> so that monthly reporting, budget planning, and benchmarks all speak the same unit.</li>
+    </ol>
+
+    <h2 id="checklist">Contract Checklist</h2>
+
+    <ul>
+      <li><strong>State gross or net explicitly</strong> on the insertion order or IO equivalent, with the fee schedule attached.</li>
+      <li><strong>List every fee</strong> that can be charged, not just the commission: technology, data, verification, ad serving, and FX charges on non-USD media.</li>
+      <li><strong>Define the reconciliation basis:</strong> which impression count (platform, third-party, or invoice) settles the monthly true-up, and which party's viewability/IVT measurement governs quality clauses.</li>
+      <li><strong>Cap or disclose pass-through costs</strong> so that data and verification fees cannot creep after signature.</li>
+      <li><strong>Require disclosure of principal-based buying</strong> if the agency can take inventory positions; margin in a principal model is invisible in a commission line.</li>
+    </ul>
+
+    <h2 id="faq">FAQ</h2>
+
+    <h3>Is gross CPM always higher than net CPM?</h3>
+    <p>Yes, for the same inventory and same fees. Gross includes the fee layers that net excludes, so gross &ge; net, with equality only when no fees apply. If a quote shows net higher than gross, one of the labels is being used unconventionally; ask for the fee breakdown.</p>
+
+    <h3>Which number should I use for budget planning?</h3>
+    <p>Use the all-in gross CPM for budget planning (it is what you will actually pay) and the net or media CPM for market benchmarking (it is what the inventory costs). Report which one each document uses; most confusion comes from unlabeled numbers.</p>
+
+    <h3>Are industry CPM benchmarks gross or net?</h3>
+    <p>Platform-derived benchmarks, including the country and platform tables on this site, are media-side figures gathered from advertising platforms: effectively net of agency and technology fees. Gross them up with your own fee schedule before treating them as your expected spending rate.</p>
+
+    <h3>Does a 15% commission mean gross is 15% above net?</h3>
+    <p>No. The traditional commission is 15% of the gross invoice, so gross equals net divided by 0.85, an approximately 17.6% markup on net. Always compute from the invoice direction rather than adding 15% to a net number; the error compounds quickly at large budgets.</p>
+
+    <h3>How do viewability and fraud adjustments interact with gross vs net?</h3>
+    <p>They stack. First normalize all proposals to an all-in gross CPM, then adjust the impression denominator for viewability and IVT; the <a href="../../blog/cpm-formula-how-it-works/#true-cpm">true CPM formula</a> in our main guide combines all three into a single cost per thousand impressions that were valid, viewable, and fully paid for.</p>
+
+    <div style="font-size:0.85rem;color:var(--text-light);margin-top:32px;padding:16px;background:#f8f9fa;border-radius:var(--radius);border-left:3px solid var(--primary);">
+      <strong>Sources &amp; methodology notes:</strong>
+      <ul style="margin:8px 0 0 18px;">
+        <li>Association of National Advertisers (ANA). Programmatic media supply-chain transparency research on fee layers and working media. <a href="https://www.ana.net/media" target="_blank" rel="nofollow noopener noreferrer">https://www.ana.net/media</a></li>
+        <li>IAB Tech Lab. Supply-chain transparency standards (sellers.json, OpenRTB supply chain object) used to trace where programmatic dollars go. <a href="https://iabtechlab.com/standards/" target="_blank" rel="nofollow noopener noreferrer">https://iabtechlab.com/standards/</a></li>
+        <li>IAB. Guidelines hub covering buying, measurement, and supply-chain practices. <a href="https://www.iab.com/guidelines/" target="_blank" rel="nofollow noopener noreferrer">https://www.iab.com/guidelines/</a></li>
+        <li><strong>Methodology note:</strong> fee percentages in this guide (10&ndash;30%) illustrate common commission and take-rate conventions; actual fee schedules vary by agency, contract, and market. Conversions use c as a share of gross invoice value. Benchmark figures referenced are media-side platform averages, not gross invoice rates.</li>
+      </ul>
+    </div>
+
+    <div class="related-links">
+      <h3>Related Tools &amp; Articles</h3>
+      <ul>
+        <li><a href="../../blog/cpm-formula-how-it-works/">CPM Formula: The Complete Guide</a></li>
+        <li><a href="../../blog/viewable-cpm-guide/">Viewable CPM: What You Paid for Seen Impressions</a></li>
+        <li><a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM: Removing Invalid Traffic</a></li>
+        <li><a href="../../calculators/batch-cpm-calculator/">Batch CPM Calculator</a></li>
+        <li><a href="../../calculators/ecpm-calculator/">eCPM Calculator</a></li>
+        <li><a href="../../benchmarks/average-cpm-by-country/">Average CPM by Country 2026</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>CPM Calculator</h4>
+        <p style="font-size:0.88rem;margin-bottom:10px;">Free online tools for calculating and optimizing advertising costs.</p>
+        <p style="font-size:0.88rem;margin-bottom:10px;"><a href="mailto:contact@cpmcalc.org" style="color:var(--primary);">contact@cpmcalc.org</a></p>
+      </div>
+      <div class="footer-col">
+        <h4>Calculators</h4>
+        <ul>
+          <li><a href="../../calculators/youtube-cpm-calculator/">YouTube CPM Calculator</a></li>
+          <li><a href="../../calculators/tiktok-cpm-calculator/">TikTok CPM Calculator</a></li>
+          <li><a href="../../calculators/ecpm-calculator/">eCPM Calculator</a></li>
+          <li><a href="../../calculators/cpm-to-cpc-converter/">CPM to CPC Converter</a></li>
+          <li><a href="../../calculators/adsense-revenue-calculator/">AdSense Calculator</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Benchmarks</h4>
+        <ul>
+          <li><a href="../../benchmarks/average-cpm-by-country/">CPM by Country</a></li>
+          <li><a href="../../benchmarks/youtube-cpm-by-niche/">YouTube CPM by Niche</a></li>
+          <li><a href="../../benchmarks/average-rpm-by-platform/">RPM by Platform</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="../../blog/cpm-formula-how-it-works/">CPM Formula Guide</a></li>
+          <li><a href="../../blog/viewable-cpm-guide/">Viewable CPM Guide</a></li>
+          <li><a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM</a></li>
+          <li><a href="../../blog/gross-vs-net-cpm/">Gross vs Net CPM</a></li>
+          <li><a href="../../about/">About Us</a></li>
+          <li><a href="../../contact/">Contact</a></li>
+          <li><a href="../../privacy/">Privacy Policy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 CPM Calculator. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="../../about/">About</a>
+        <a href="../../contact/">Contact</a>
+        <a href="../../privacy/">Privacy</a>
+      </div>
+    </div>
+  </footer>
+<script>
+document.querySelectorAll('.has-dropdown > a').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    if (window.innerWidth <= 768) {
+      if (!this.parentElement.classList.contains('open')) {
+        e.preventDefault();
+        this.parentElement.classList.add('open');
+      }
+    }
+  });
+});
+</script>
+<div id="cookie-banner" style="display:none;position:fixed;bottom:0;left:0;right:0;background:#1a1a2e;color:#fff;padding:20px;z-index:9999;box-shadow:0 -2px 10px rgba(0,0,0,0.2);">
+  <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px;">
+    <p style="margin:0;flex:1;font-size:0.9rem;line-height:1.5;">
+      We use cookies to improve your experience. By continuing to use this site, you agree to our use of cookies.
+      <a href="/privacy/" style="color:#4a9eff;text-decoration:underline;">Learn more</a>
+    </p>
+    <div style="display:flex;gap:10px;flex-shrink:0;">
+      <button onclick="acceptCookies()" style="background:#4a9eff;color:#fff;border:none;padding:10px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:0.9rem;">Accept</button>
+      <button onclick="declineCookies()" style="background:transparent;color:#fff;border:1px solid #fff;padding:10px 24px;border-radius:6px;cursor:pointer;font-weight:600;font-size:0.9rem;">Decline</button>
+    </div>
+  </div>
+</div>
+<script>
+function acceptCookies(){localStorage.setItem('cookie_consent','accepted');document.getElementById('cookie-banner').style.display='none';}
+function declineCookies(){localStorage.setItem('cookie_consent','declined');document.getElementById('cookie-banner').style.display='none';}
+if(!localStorage.getItem('cookie_consent')){document.getElementById('cookie-banner').style.display='block';}
+</script>
+</body>
+</html>
