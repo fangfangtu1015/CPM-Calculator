@@ -277,6 +277,44 @@ nav > ul > li:hover > .dropdown-menu {
   text-align: left;
 }
 
+.currency-label {
+  font-weight: normal;
+  font-size: 0.85em;
+  color: var(--text-light);
+}
+
+/* Calculator Tabs */
+.calc-tabs {
+  display: flex;
+  gap: 8px;
+  margin: 0 0 22px;
+  border-bottom: 2px solid var(--border);
+}
+.calc-tab {
+  flex: 1;
+  padding: 12px 16px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-light);
+  cursor: pointer;
+  transition: color 0.2s, border-color 0.2s;
+}
+.calc-tab:hover { color: var(--primary); }
+.calc-tab.active { color: var(--primary); border-bottom-color: var(--primary); }
+.calc-panel { display: none; }
+.calc-panel.active { display: block; }
+.calc-note {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-top: 14px;
+  text-align: left;
+}
+
 /* Content Section */
 .content-section {
   padding: 50px 20px;
@@ -633,6 +671,140 @@ nav > ul > li:hover > .dropdown-menu {
   .tools-grid { grid-template-columns: 1fr; }
   .blog-grid { grid-template-columns: 1fr; }
   .calc-card { margin: -20px 10px 30px; padding: 20px; }
+}
+
+/* Benchmark Explorer */
+.bench-toolbar {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.bench-toolbar .form-group { margin-bottom: 0; }
+.bench-count {
+  font-size: 0.85rem;
+  color: var(--text-light);
+  margin-bottom: 10px;
+}
+.explorer-wrap {
+  max-height: 520px;
+  overflow-y: auto;
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.explorer-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+.explorer-table th {
+  position: sticky;
+  top: 0;
+  background: #f8f9fa;
+  text-align: left;
+  padding: 10px 12px;
+  font-weight: 700;
+  border-bottom: 2px solid var(--border);
+  z-index: 1;
+}
+.explorer-table td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--border);
+}
+.explorer-table tbody tr { cursor: pointer; transition: background 0.15s; }
+.explorer-table tbody tr:hover { background: #f0f4ff; }
+.explorer-table tbody tr.selected { background: var(--primary-light); }
+
+.tier-badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 100px;
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+.tier-badge.tier-1 { background: #eff6ff; color: #1d4ed8; }
+.tier-badge.tier-2 { background: #ecfdf5; color: #059669; }
+.tier-badge.tier-3 { background: #f8fafc; color: #64748b; }
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 18px 0;
+}
+.stat-card {
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  text-align: center;
+}
+.stat-value {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+.stat-label {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  margin-top: 3px;
+}
+
+.bar-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+.bar-label {
+  flex: 0 0 150px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: right;
+  color: var(--text);
+}
+.bar-track {
+  flex: 1;
+  height: 18px;
+  background: #eef2f7;
+  border-radius: 100px;
+  overflow: hidden;
+}
+.bar-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 100px;
+  transition: width 0.3s;
+}
+.bar-fill.bar-alt { background: #7c9cf5; }
+.bar-value {
+  flex: 0 0 74px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-light);
+  text-align: right;
+}
+.bar-row.highlight .bar-label { color: var(--primary); }
+
+.verdict-box { display: none; }
+.verdict-box.show { display: block; }
+.verdict-box {
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-radius: var(--radius);
+  font-size: 0.92rem;
+  border-left: 4px solid;
+}
+.verdict-box.verdict-good { background: #ecfdf5; border-color: #10b981; }
+.verdict-box.verdict-warn { background: #fffbeb; border-color: #f59e0b; }
+.verdict-box.verdict-bad { background: #fef2f2; border-color: #ef4444; }
+
+@media (max-width: 600px) {
+  .bench-toolbar { grid-template-columns: 1fr; gap: 10px; }
+  .stat-grid { grid-template-columns: 1fr 1fr; }
+  .bar-label { flex: 0 0 100px; font-size: 0.78rem; }
+  .bar-value { flex: 0 0 60px; }
 }
 
 /* Utility */
