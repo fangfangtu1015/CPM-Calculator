@@ -19,7 +19,7 @@
   <meta name="twitter:description" content="Served impressions are not seen impressions. Learn the MRC viewability rules, the vCPM formula, worked examples, and how to negotiate viewability guarantees.">
   <meta name="twitter:image" content="https://cpmcalc.org/images/blog-viewable-cpm.webp">
   <meta property="article:published_time" content="2026-12-08T00:00:00+08:00">
-  <meta property="article:modified_time" content="2026-12-08T00:00:00+08:00">
+  <meta property="article:modified_time" content="2026-12-09T00:00:00+08:00">
   <meta property="article:author" content="https://cpmcalc.org/about/">
   <link rel="stylesheet" href="/css/style.css">
   <script type="application/ld+json">
@@ -30,7 +30,7 @@
     "description": "Served impressions are not seen impressions. Learn the MRC viewability rules, the vCPM formula, worked examples, and how to negotiate viewability guarantees.",
     "url": "https://cpmcalc.org/blog/viewable-cpm-guide/",
     "datePublished": "2026-12-08",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-09",
     "publisher": {
       "@type": "Organization",
       "name": "CPM Calculator",
@@ -133,7 +133,7 @@
   </section>
 
   <div class="container" style="max-width:780px;padding-top:20px;">
-  <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:16px;">Published: Dec 8, 2026 &middot; Updated: Dec 8, 2026 &middot; 10 min read</p>
+  <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:16px;">Published: Dec 8, 2026 &middot; Updated: Dec 9, 2026 &middot; 10 min read</p>
 </div>
 
 <div style="max-width:780px;margin:0 auto 24px;border-radius:var(--radius);overflow:hidden;">
@@ -172,7 +172,7 @@
       <li><strong>Stacked or stuffed placements:</strong> multiple ads stacked in one slot or a 1&times;1 pixel "stuffing" an ad into an invisible area, inflating impression counts on low-quality inventory.</li>
     </ul>
 
-    <p>Because these failure modes vary enormously by placement and publisher, the share of viewable impressions ranges from well above 70% on premium, above-the-fold inventory to well below 40% on the worst long-tail supply. Averaging across the open web, measurement vendors and Google's Active View reporting have historically put display viewability in the 60&ndash;70% range for well-managed buys; treat that as a planning assumption, not a guarantee for any specific placement.</p>
+    <p>Because these failure modes vary by placement and publisher, viewability differs sharply between buys. Published measurement supports a narrower set of anchors than the folklore: IAS's 21st Media Quality Report measured global display viewability at 67.9% across open-web supply in 2025, with desktop at 71.6% and mobile web at 64.5% (see <a href="#benchmarks">the benchmarks below</a>). Placement-level extremes beyond those measured segments could not be traced to a public, methodology-explained dataset, so this guide does not quote fixed premium or long-tail percentages &mdash; replace the market averages with your own verification reports wherever you have them.</p>
 
     <h2 id="mrc-standard">The MRC Viewability Standard</h2>
 
@@ -232,9 +232,11 @@
       Viewability Rate = Viewable Impressions &divide; Measurable Impressions
     </div>
 
-    <p>An impression is measurable only if the measurement script actually ran and could observe the viewport: tags that never fired, requests that timed out, and slots rendered after the visitor left fall outside the denominator entirely. That unmeasured tail is invisible in the viewability rate but fully priced in your invoice. The ANA's programmatic transparency benchmarking has repeatedly found non-measurable impressions to be a larger share of spend than non-viewable ones, which means the biggest visibility hole often sits outside the metric everyone quotes. When you build a true-CPM model, state explicitly how you treat the unmeasurable remainder: excluding it is conservative; extrapolating the measured rate onto it (as some contracts do) is the seller-friendly alternative. Our <a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM</a> guide and the <a href="../../blog/cpm-formula-how-it-works/#true-cpm">true CPM formula</a> take the conservative approach.</p>
+    <p>An impression is measurable only if the measurement script actually ran and could observe the viewport: tags that never fired, requests that timed out, and slots rendered after the visitor left fall outside the denominator entirely. That unmeasured tail is invisible in the viewability rate but fully priced in your invoice. The best public measurement of the wider gap is the ISBA/PwC Programmatic Supply Chain Transparency Study (May 2020), which found that 15% of advertiser spend &mdash; the study's "unknown delta" &mdash; could not be attributed to any participant in the supply chain at all. When you build a true-CPM model, state explicitly how you treat the unmeasurable remainder: excluding it is conservative; extrapolating the measured rate onto it (as some contracts do) is the seller-friendly alternative. Our <a href="../../blog/fraud-adjusted-cpm/">Fraud-Adjusted CPM</a> guide and the <a href="../../blog/cpm-formula-how-it-works/#true-cpm">true CPM formula</a> take the conservative approach.</p>
 
     <h2 id="worked-examples">Worked Examples</h2>
+
+    <p>The three scenarios below are hypothetical campaigns with round numbers chosen for clean arithmetic; their viewability rates sit inside the range of measured market data (IAS measured 64.5%&ndash;71.6% across segments in 2025), but treat them as illustrations, not benchmarks.</p>
 
     <h3>Example 1: Standard Display Buy at 70% Viewability</h3>
     <p>A campaign spends $10,000, delivers 2,000,000 impressions, and the verification report shows a 70% viewability rate.</p>
@@ -329,8 +331,8 @@
     <p>Viewability is one of the few quality metrics you can write into a contract. Practical levers, in order of usefulness:</p>
 
     <ol>
-      <li><strong>Set a viewability floor.</strong> A 60&ndash;70% MRC-standard commitment is a normal ask for display campaigns; premium placements can support higher. Clarify whether the guarantee applies to your third-party measurement or the seller's own numbers, and which vendor arbitrates.</li>
-      <li><strong>Add a measurability commitment.</strong> Almost nobody negotiates this, yet it guards the 15%-sized hole described above: a minimum share of impressions that must be measurable by the controlling vendor, with the unmeasurable remainder excluded from billing or credited at the measured rate. Name a controlling measurement vendor and a discrepancy tolerance (10% of impressions is the widely used reconciliation trigger).</li>
+      <li><strong>Set a viewability floor.</strong> A floor in the 60&ndash;70% range tracks measured market averages (IAS: 67.9% global display in 2025), so it is an ask sellers can plausibly meet; premium placements can support higher commitments. Clarify whether the guarantee applies to your third-party measurement or the seller's own numbers, and which vendor arbitrates.</li>
+      <li><strong>Add a measurability commitment.</strong> Almost nobody negotiates this, yet it guards the gap described above &mdash; the ISBA/PwC 15% unknown delta plus whatever share of your own impressions never fires a measurement tag: set a minimum share of impressions that must be measurable by the controlling vendor, and have the unmeasurable remainder excluded from billing or credited at the measured rate. Name a controlling measurement vendor and write an explicit discrepancy tolerance into the insertion order.</li>
       <li><strong>Attach a remedy.</strong> A guarantee without a remedy is decoration. Ask for makegood impressions, a rate adjustment, or the right to cancel if the floor is missed over a defined measurement window.</li>
       <li><strong>Specify placements and exclusions.</strong> Above-the-fold, fixed positions, app exclusion lists, and MFA exclusions prevent the low-viewability tail from entering your buy in the first place; prevention beats remediation.</li>
       <li><strong>Require verification tags.</strong> Insist that third-party measurement tags (IAS, DoubleVerify, or equivalent) can serve on the inventory, and get reporting access at the domain and placement level.</li>
@@ -347,7 +349,7 @@
     <p>Yes, vCPM is the standard abbreviation for viewable CPM. Just confirm whether a document uses vCPM as a derived metric (calculated from viewability rate) or as a billing model (paying only for viewable impressions); the formulas differ as described above.</p>
 
     <h3>What viewability rate should I require?</h3>
-    <p>For display, 60&ndash;70% measured against the MRC standard is a reasonable floor for most buys, with premium placements supporting higher commitments. For in-stream video, expectations are structurally higher because of the player context. Benchmarks are a starting position; your own historical measurement is the better anchor.</p>
+    <p>For display, a floor in the 60&ndash;70% range tracks measured market averages (IAS's 21st Media Quality Report put global display at 67.9% in 2025), so it is a reasonable starting position for most buys, with premium placements supporting higher commitments. For in-stream video, expectations are structurally higher because of the player context (IAS measured video at 79.7%). Benchmarks are a starting position; your own historical measurement is the better anchor.</p>
 
     <h3>Why doesn't Meta report viewability like Google?</h3>
     <p>Meta applies its own on-screen impression definition inside Ads Manager and historically has not exposed MRC-standard viewable-impression metrics at the same granularity as Google's Active View. That makes cross-platform viewability comparisons imprecise; keep viewability analysis within platforms that report it against the standard, and judge social platforms on their own engagement metrics.</p>
@@ -361,8 +363,8 @@
         <li>Google Ads Help. <em>About viewability and Active View reporting metrics.</em> 2026. Source for MRC viewability thresholds and Active View metric definitions. <a href="https://support.google.com/google-ads/answer/7029393" target="_blank" rel="nofollow noopener noreferrer">https://support.google.com/google-ads/answer/7029393</a></li>
         <li>Media Rating Council (MRC). Viewable ad impression measurement guidelines and accreditation program. <a href="https://www.mediaRatingcouncil.org/" target="_blank" rel="nofollow noopener noreferrer">https://www.mediaRatingcouncil.org/</a></li>
         <li>IAB. Measurement guidelines hub covering viewability and related digital measurement standards. <a href="https://www.iab.com/guidelines/" target="_blank" rel="nofollow noopener noreferrer">https://www.iab.com/guidelines/</a></li>
-        <li>Integral Ad Science. <em>21st Media Quality Report.</em> Published July 2026; measures 2025 open-web activity across 300B+ daily digital interactions. Source for the 67.9% display, 79.7% video, 71.6% desktop, and 64.5% mobile web viewability figures.</li>
-        <li>Association of National Advertisers (ANA). Programmatic Transparency Benchmark (with TAG TrustNet and Fiducia), Q3 2025&ndash;Q2 2026 editions. Source for the non-measurable vs non-viewable spend comparison and the measurability clause rationale. <a href="https://www.ana.net/media" target="_blank" rel="nofollow noopener noreferrer">https://www.ana.net/media</a></li>
+        <li>Integral Ad Science. <em>21st Media Quality Report.</em> Published July 2026; measures 2025 open-web activity across 300B+ daily digital interactions. Source for the 67.9% display, 79.7% video, 71.6% desktop, and 64.5% mobile web viewability figures. Figures verified via the report summary at <a href="https://www.digitalapplied.com/blog/ias-media-quality-report-2026-mfa-viewability-benchmarks" target="_blank" rel="nofollow noopener noreferrer">Digital Applied (July 2026)</a>.</li>
+        <li>ISBA / PwC. <em>Programmatic Supply Chain Transparency Study</em> (executive summary), May 2020. Source for the 15% "unknown delta" of advertiser spend that could not be attributed to any participant in the supply chain. <a href="https://acaweb.ca/en/wp-content/uploads/sites/2/2020/05/ISBA-executive-summary-programmatic-supply-chain-transparency-study.pdf" target="_blank" rel="nofollow noopener noreferrer">PDF via the Association of Canadian Advertisers</a></li>
         <li><strong>Planning assumptions:</strong> the viewability ranges in this article are directional industry benchmarks, not guarantees. Verify against your own MRC-accredited measurement before making budget decisions.</li>
       </ul>
     </div>

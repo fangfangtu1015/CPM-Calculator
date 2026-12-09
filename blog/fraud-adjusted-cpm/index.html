@@ -19,7 +19,7 @@
   <meta name="twitter:description" content="Invalid traffic inflates impression counts and hides your real CPM. Learn GIVT vs SIVT, the clean CPM formula, detection methods, and supply-chain defenses for 2026.">
   <meta name="twitter:image" content="https://cpmcalc.org/images/blog-fraud-adjusted-cpm.webp">
   <meta property="article:published_time" content="2026-12-08T00:00:00+08:00">
-  <meta property="article:modified_time" content="2026-12-08T00:00:00+08:00">
+  <meta property="article:modified_time" content="2026-12-09T00:00:00+08:00">
   <meta property="article:author" content="https://cpmcalc.org/about/">
   <link rel="stylesheet" href="/css/style.css">
   <script type="application/ld+json">
@@ -30,7 +30,7 @@
     "description": "Invalid traffic inflates impression counts and hides your real CPM. Learn GIVT vs SIVT, the clean CPM formula, detection methods, and supply-chain defenses for 2026.",
     "url": "https://cpmcalc.org/blog/fraud-adjusted-cpm/",
     "datePublished": "2026-12-08",
-    "dateModified": "2026-12-08",
+    "dateModified": "2026-12-09",
     "publisher": {
       "@type": "Organization",
       "name": "CPM Calculator",
@@ -133,7 +133,7 @@
   </section>
 
   <div class="container" style="max-width:780px;padding-top:20px;">
-  <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:16px;">Published: Dec 8, 2026 &middot; Updated: Dec 8, 2026 &middot; 11 min read</p>
+  <p style="font-size:0.9rem;color:var(--text-light);margin-bottom:16px;">Published: Dec 8, 2026 &middot; Updated: Dec 9, 2026 &middot; 11 min read</p>
 </div>
 
 <div style="max-width:780px;margin:0 auto 24px;border-radius:var(--radius);overflow:hidden;">
@@ -188,14 +188,14 @@
 
     <p>Both categories are covered by MRC invalid-traffic guidelines and appear in the IAB Tech Lab's taxonomy work. In practice, platforms like Google filter GIVT automatically from billable metrics (AdSense and Google Ads report net of compliant GIVT filtration), while SIVT requires dedicated detection and remains the reason third-party verification exists.</p>
 
-    <p>A third, more recent category matters for display buys: <strong>made-for-advertising (MFA) sites</strong>. These are sites built primarily to monetize ad impressions rather than to serve readers: thin content, aggressive ad density, paid traffic sources, and rapid page-to-page click loops. The traffic may be human, so it is not classic "fraud," but the impressions carry almost no brand value and drag average CPM efficiency down. The scale is material: the ANA's programmatic benchmarking measured MFA exposure at 0.5% of spend in Q3 2025 and 1.1% by Q1 2026 among participating marketers, while its earlier $88B supply-chain audit attributed roughly 21% of measured impressions and 15% of media dollars to MFA sites. Industry attention has grown sharply since 2024, and major exchanges and platforms have added MFA definitions and exclusions.</p>
+    <p>A third, more recent category matters for display buys: <strong>made-for-advertising (MFA) sites</strong>. These are sites built primarily to monetize ad impressions rather than to serve readers: thin content, aggressive ad density, paid traffic sources, and rapid page-to-page click loops. The traffic may be human, so it is not classic "fraud," but the impressions carry almost no brand value and drag average CPM efficiency down. The scale is material. The ANA's 2023 Programmatic Media Supply Chain Transparency Study attributed roughly 21% of measured impressions and 15% of media dollars to MFA sites (<a href="https://integralads.com/news/ias-new-mfa-site-detection-avoidance-technology/" target="_blank" rel="nofollow noopener noreferrer">IAS summary</a>; <a href="https://ppc.land/check-my-ads-says-google-profits-twice-from-publisher-content/" target="_blank" rel="nofollow noopener noreferrer">PPC Land recap</a>). The ANA's newer quarterly benchmark shows member-level exposure far lower but rising &mdash; from 0.6% of programmatic spend in Q4 2025 to 1.1% in Q1 2026 (<a href="https://www.morketing.com/detail/28620" target="_blank" rel="nofollow noopener noreferrer">Morketing</a>; <a href="https://www.tagtoday.net/blog/july-2026" target="_blank" rel="nofollow noopener noreferrer">TAG, 2026</a>). Industry attention has grown sharply since 2024, and major exchanges and platforms have added MFA definitions and exclusions.</p>
 
     <h2 id="scale">How Much Invalid Traffic There Is</h2>
 
     <p>Quoted fraud rates depend heavily on what is measured, by whom, and where:</p>
 
     <ul>
-      <li><strong>Open-web programmatic display</strong> is the highest-risk environment because inventory passes through many intermediaries. Verification vendors commonly report combined GIVT and SIVT rates in the 5&ndash;15% range, with distressed long-tail inventory running worse.</li>
+      <li><strong>Open-web programmatic display</strong> is the highest-risk environment because inventory passes through many intermediaries. Measured rates: IAS put global fraud at <strong>10.9%</strong> for campaigns without anti-fraud optimization in 2024, and Pixalate measured <strong>19%</strong> IVT on desktop and mobile web open-programmatic traffic in Q2 2025, with mobile app supply at <strong>29%</strong>.</li>
       <li><strong>Walled gardens</strong> (Google, Meta, TikTok, Amazon) apply their own filtration before billing and publish reports net of at least general IVT, which typically keeps detectable rates lower. This does not make them fraud-free; it means the filtering happens upstream of your dashboard.</li>
       <li><strong>Click-based fraud</strong> (click farms, click injection on mobile apps) inflates CTR as well as impressions, which distorts CPC and conversion metrics even when network-level filtration removes some of the traffic.</li>
     </ul>
@@ -213,47 +213,41 @@
       </thead>
       <tbody>
         <tr>
-          <td>Blended IVT, unfiltered buys</td>
-          <td>US display + video</td>
-          <td><strong>9.96%</strong></td>
-          <td>TAG, 2023</td>
-        </tr>
-        <tr>
-          <td>IVT on certified channels</td>
-          <td>Same market</td>
-          <td><strong>&lt;1%</strong></td>
-          <td>TAG Certified, 2023</td>
-        </tr>
-        <tr>
           <td>Fraud rate, non-optimized campaigns</td>
-          <td>Open-web display/video</td>
+          <td>Global display and video</td>
           <td><strong>10.9%</strong></td>
-          <td>IAS, period ending Q4 2024</td>
+          <td>IAS 20th MQR, 2024 data</td>
         </tr>
         <tr>
           <td>Fraud rate, optimized campaigns</td>
           <td>Same inventory</td>
-          <td>0.6&ndash;0.7%</td>
-          <td>IAS, period ending Q4 2024</td>
+          <td><strong>0.7%</strong></td>
+          <td>IAS 20th MQR, 2024 data</td>
         </tr>
         <tr>
-          <td>Mobile in-app IVT</td>
-          <td>Open programmatic app</td>
-          <td><strong>23%</strong> globally</td>
-          <td>Pixalate, Q1 2024</td>
+          <td>IVT, mobile app open programmatic</td>
+          <td>Global</td>
+          <td><strong>29%</strong></td>
+          <td>Pixalate, Q2 2025</td>
         </tr>
         <tr>
-          <td>App without app-ads.txt</td>
-          <td>Mobile apps</td>
-          <td>78% higher IVT than apps with one</td>
-          <td>Pixalate, Q1 2024</td>
+          <td>IVT, desktop + mobile web</td>
+          <td>Global open programmatic</td>
+          <td><strong>19%</strong></td>
+          <td>Pixalate, Q2 2025</td>
+        </tr>
+        <tr>
+          <td>IVT, CTV</td>
+          <td>Global open programmatic</td>
+          <td><strong>18%</strong></td>
+          <td>Pixalate, Q2 2025</td>
         </tr>
       </tbody>
     </table>
-    <p style="font-size:0.85rem;color:var(--text-light);"><strong>Methodology note:</strong> these figures use different bases (impression-level flagged rates on tagged inventory for IAS and Pixalate; network-level blended rates for TAG) and should not be averaged into one number. Their consistent direction, however, is the point: measured IVT collapses when buys run through filtered or certified paths, and rises sharply in unmanaged mobile in-app supply.</p>
+    <p style="font-size:0.85rem;color:var(--text-light);"><strong>Methodology note:</strong> these figures use different bases &mdash; IAS reports fraud rates for campaigns with and without anti-fraud optimization, Pixalate reports IVT rates on open-programmatic traffic by device (120+ billion impressions analyzed in Q2 2025), and both are vendor-measured. Do not average them into one number. The consistent direction is the point: measured IVT collapses when buys run through optimized or verified paths (10.9% to 0.7% in IAS data) and rises toward 29% in unmanaged open mobile-app supply.</p>
 
     <div class="key-point">
-      <strong>Planning assumption:</strong> for open-web display, budget with a 5&ndash;15% IVT assumption unless your own verification says otherwise; for walled gardens, rely on platform-filtrated numbers but still monitor placement reports. Never use these ranges as a substitute for measurement on large buys; they exist to make unmeasured buys honest, not to replace verification.
+      <strong>Planning assumption:</strong> for unprotected open-web display, budget with an IVT assumption around the measured 10&ndash;20% band (IAS 10.9% global unprotected; Pixalate 19% web) and near 29% for open mobile-app inventory; optimized buys collapse toward the 0.7% IAS measured. Walled gardens filter before billing, so rely on platform numbers but still monitor placement reports. Never use these anchors as a substitute for measurement on large buys; they exist to make unmeasured buys honest, not to replace verification.
     </div>
 
     <h2 id="clean-cpm-formula">The Clean CPM Formula</h2>
@@ -311,7 +305,7 @@
       </tbody>
     </table>
 
-    <p>The math looks modest at the single-campaign level. The real damage shows up in comparisons: two placements with identical reported CPMs can differ by 20% or more in clean CPM, and a $3 remnant placement with 15% IVT and 40% viewability is far more expensive per genuine impression than a $5 placement with 8% IVT and 70% viewability. That combined view is the next section.</p>
+    <p>The math looks modest at the single-campaign level. The real damage shows up in comparisons once IVT and viewability are applied together: a $3 remnant placement with 15% IVT and 40% viewability costs about $8.82 per thousand valid, viewable impressions, versus about $7.76 for a $5 placement with 8% IVT and 70% viewability &mdash; the nominally cheaper CPM is the more expensive buy. That combined view is the next section.</p>
 
     <h2 id="true-cpm">Combining with Viewability: True CPM</h2>
 
@@ -355,7 +349,7 @@
       </tbody>
     </table>
 
-    <p>The reported $5.00 CPM is really $7.76 per thousand impressions that were both valid and viewable, a 55% gap. Whether that matters for your campaign depends on the goal: for a brand campaign paying for attention, it matters enormously; for a direct-response campaign, the same problem shows up as inflated CPCs and depressed conversion rates, because clicks from invalid traffic almost never convert.</p>
+    <p>Under these assumptions, the reported $5.00 CPM is really $7.76 per thousand impressions that were both valid and viewable &mdash; a 55% premium. Whether that matters for your campaign depends on the goal: for a brand campaign paying for attention, it matters enormously; for a direct-response campaign, the same problem shows up as inflated CPCs and depressed conversion rates, because clicks from invalid traffic almost never convert.</p>
 
     <div class="calc-card" style="margin:24px auto 32px;">
       <h3>True CPM Calculator</h3>
@@ -441,7 +435,7 @@
     <ol>
       <li><strong>Platform filtration and reporting.</strong> Google Ads/AdSense and other walled gardens filter compliant GIVT before billing and expose invalid-traffic reporting in some products. This is table stakes, not full coverage.</li>
       <li><strong>Third-party verification.</strong> MRC-accredited vendors such as DoubleVerify, Integral Ad Science (IAS), and HUMAN measure IVT independently by wrapping tags around creatives and analyzing each impression's signals. On open-web programmatic buys, independent verification should be a contract requirement.</li>
-      <li><strong>Your own anomaly review.</strong> Behaviors that deserve investigation in every monthly review: CTRs far below probable human baseline (e.g., 0.01%) <em>or</em> implausibly high (e.g., 20&ndash;30%); conversions concentrated on a handful of domains you cannot identify; suspiciously steady hourly impression patterns; and placement reports filled with sites you have never heard of and cannot visit as a normal reader.</li>
+      <li><strong>Your own anomaly review.</strong> Behaviors that deserve investigation in every monthly review: CTRs far from the platform norm &mdash; Scale Growth's 2026 benchmarks put display CTR at 0.46% and search CTR at 6.66% (<a href="https://scalegrowth.digital/resources/ppc/google-ads-benchmarks/" target="_blank" rel="nofollow noopener noreferrer">Scale Growth</a>), so a display line reporting 0.01% or 25% deserves a look; conversions concentrated on a handful of domains you cannot identify; suspiciously steady hourly impression patterns; and placement reports filled with sites you have never heard of and cannot visit as a normal reader.</li>
     </ol>
 
     <div class="key-point">
@@ -466,8 +460,8 @@
     <ul>
       <li><strong>Automatic GIVT filtration:</strong> platforms such as Google Ads and AdSense exclude compliant general invalid traffic from billing before you ever see the number. This is the baseline layer.</li>
       <li><strong>IVT refunds:</strong> for Display &amp; Video 360, Google documents that exchange partners refund detected IVT, which surfaces as an adjustment line on settlement reports rather than as a dashboard metric. Check the adjustment line, not the campaign report, when reconciling.</li>
-      <li><strong>Post-impression detection windows:</strong> some channels reserve a window (Amazon Ads discloses a 30-day post-impression window in its traffic-validation terms) to detect and bill back invalid traffic after delivery.</li>
-      <li><strong>Contractual clawbacks and make-goods:</strong> programmatic insertion orders typically name a controlling measurement vendor and a discrepancy tolerance (10% is the widely used reconciliation trigger); a traffic-quality warranty with a maximum SIVT rate and a stated lookback window converts vendor detection into a refund or replacement impressions. Clawback-style reports that provide hash-signed evidence of invalid impressions, such as Pixalate's since November 2025 with up to a 12-month lookback, exist to make those claims defensible.</li>
+      <li><strong>Post-impression detection windows:</strong> some channels reserve a window to detect and bill back invalid traffic after delivery &mdash; Amazon Ads documents monitoring traffic data for up to 30 days after the fact (<a href="https://advertising.amazon.com/help/GBYPYH79NGJJ5JPS" target="_blank" rel="nofollow noopener noreferrer">Amazon Ads, traffic validation</a>).</li>
+      <li><strong>Contractual clawbacks and make-goods:</strong> programmatic insertion orders typically name a controlling measurement vendor and a discrepancy tolerance above which make-goods or clawbacks apply; a traffic-quality warranty with a maximum SIVT rate and a stated lookback window converts vendor detection into a refund or replacement impressions. Hash-signed evidence reports, such as Pixalate's Clawback Report, launched in November 2025 with up to a 12-month lookback (<a href="https://m.sohu.com/a/953501682_122056407/" target="_blank" rel="nofollow noopener noreferrer">launch coverage</a>), exist to make those claims defensible.</li>
       <li><strong>Publisher withholding:</strong> on the sell side, ad networks can withhold a publisher's earnings for invalid activity, up to the prior 60 days of earnings on AdSense; if you operate a site, monitor for invalid-traffic warnings as seriously as an account suspension.</li>
     </ul>
 
@@ -483,7 +477,7 @@
     <p>Nothing. Both terms describe the same calculation: reported cost divided by impressions after removing the invalid share. "Fraud-adjusted" emphasizes the cause of the adjustment; "clean" emphasizes the resulting number.</p>
 
     <h3>What IVT rate should I assume for programmatic display?</h3>
-    <p>A 5&ndash;15% planning range is realistic for open-web programmatic, with the upper half applying to long-tail and unvetted inventory. Walled gardens filter before billing, so their reported numbers are already lower. On significant buys, replace assumptions with MRC-accredited measurement.</p>
+    <p>Anchor on measured data: IAS reported a 10.9% global fraud rate for campaigns without anti-fraud optimization in 2024 and 0.7% for optimized ones, while Pixalate measured 19% IVT on open web and 29% on open mobile app in Q2 2025. For planning, assume the low-to-high teens for unprotected open-web display and up to ~29% for unvetted mobile-app supply. Walled gardens filter before billing, so their reported numbers are already lower. On significant buys, replace assumptions with MRC-accredited measurement.</p>
 
     <h3>Does Google Ads already remove invalid traffic from CPM?</h3>
     <p>Google filters compliant general invalid traffic before billing and reports some products net of that filtration, but sophisticated invalid traffic requires ongoing analysis and independent verification is still recommended for open-web buys. Treat platform filtration as a first layer, not the whole defense.</p>
@@ -500,13 +494,14 @@
         <li>Media Rating Council (MRC). Invalid traffic detection and filtration guidelines, including GIVT and SIVT definitions and accreditation criteria. <a href="https://www.mediaRatingcouncil.org/" target="_blank" rel="nofollow noopener noreferrer">https://www.mediaRatingcouncil.org/</a></li>
         <li>IAB Tech Lab. Standards library covering ads.txt, sellers.json, OpenRTB supply-chain transparency, and the IVT taxonomy. <a href="https://iabtechlab.com/standards/" target="_blank" rel="nofollow noopener noreferrer">https://iabtechlab.com/standards/</a></li>
         <li>IAB. Measurement guidelines hub. <a href="https://www.iab.com/guidelines/" target="_blank" rel="nofollow noopener noreferrer">https://www.iab.com/guidelines/</a></li>
-        <li>Association of National Advertisers (ANA). Programmatic supply-chain transparency research documenting how much open-web programmatic spend fails to reach consumers, plus MFA exposure benchmarks (Q3 2025: 0.5% of spend; Q1 2026: 1.1%). <a href="https://www.ana.net/media" target="_blank" rel="nofollow noopener noreferrer">https://www.ana.net/media</a></li>
-        <li>Trustworthy Accountability Group (TAG). Invalid traffic report, 2023: blended 9.96% IVT on unfiltered buys versus under 1% on TAG-certified channels.</li>
-        <li>Integral Ad Science (IAS). Fraud-rate reporting for the period ending Q4 2024 (10.9% non-optimized vs 0.6&ndash;0.7% optimized); 21st Media Quality Report (July 2026) for viewability and IVT context.</li>
-        <li>Pixalate. Internet Evidence Gathering, Q1 2024 (23% mobile in-app IVT globally; 78% higher IVT on apps without app-ads.txt); Clawback reporting, November 2025 (41 IVT types, up to 12-month lookback).</li>
-        <li>DoubleVerify. CTV fraud analysis (May 2026) and AI-crawler IVT reporting (January 2025).</li>
+        <li>Association of National Advertisers (ANA). Programmatic Media Supply Chain Transparency Study (2023), which attributed 21% of measured impressions and 15% of media dollars to MFA sites (<a href="https://integralads.com/news/ias-new-mfa-site-detection-avoidance-technology/" target="_blank" rel="nofollow noopener noreferrer">IAS summary</a>; <a href="https://ppc.land/check-my-ads-says-google-profits-twice-from-publisher-content/" target="_blank" rel="nofollow noopener noreferrer">PPC Land recap</a>), and the quarterly Programmatic Transparency Benchmark: 0.6% of spend on MFA in Q4 2025 rising to 1.1% in Q1 2026 (<a href="https://www.morketing.com/detail/28620" target="_blank" rel="nofollow noopener noreferrer">Morketing</a>; <a href="https://www.tagtoday.net/blog/july-2026" target="_blank" rel="nofollow noopener noreferrer">TAG</a>).</li>
+        <li>Trustworthy Accountability Group (TAG). July 2026 analysis citing the ANA Q1 2026 benchmark's 1.1% MFA level. <a href="https://www.tagtoday.net/blog/july-2026" target="_blank" rel="nofollow noopener noreferrer">https://www.tagtoday.net/blog/july-2026</a></li>
+        <li>Integral Ad Science (IAS). 20th Media Quality Report (May 2025), covering 2024 data: global fraud rate of 10.9% for non-optimized campaigns versus 0.7% for optimized campaigns, a 15&times; difference. <a href="https://avia.org/iass-20th-media-quality-report-reveals-ad-fraud-is-on-the-rise-but-optimization-strategies-protect-budgets-and-deliver-higher-performance/" target="_blank" rel="nofollow noopener noreferrer">Press release reprint</a>.</li>
+        <li>Pixalate. Q2 2025 Global Ad Fraud Benchmarks Report (August 2025): 29% IVT on open-programmatic mobile app traffic, 19% on desktop and mobile web, 18% on CTV, from 120+ billion impressions analyzed. <a href="https://www.pixalate.com/blog/q2-2025-global-ad-fraud-benchmarks-report" target="_blank" rel="nofollow noopener noreferrer">pixalate.com</a>. Clawback Report launched November 2025 with up to a 12-month lookback. <a href="https://m.sohu.com/a/953501682_122056407/" target="_blank" rel="nofollow noopener noreferrer">Launch coverage</a>.</li>
+        <li>Scale Growth. Google Ads benchmarks (2026): display CTR 0.46% and search CTR 6.66%, used as anomaly-review anchors. <a href="https://scalegrowth.digital/resources/ppc/google-ads-benchmarks/" target="_blank" rel="nofollow noopener noreferrer">https://scalegrowth.digital/resources/ppc/google-ads-benchmarks/</a></li>
+        <li>Amazon Ads. Traffic validation policy, documenting invalid-traffic monitoring for up to 30 days post-impression. <a href="https://advertising.amazon.com/help/GBYPYH79NGJJ5JPS" target="_blank" rel="nofollow noopener noreferrer">https://advertising.amazon.com/help/GBYPYH79NGJJ5JPS</a></li>
         <li>Google. Display &amp; Video 360 invalid traffic refund documentation (<a href="https://support.google.com/displayvideo/answer/7556661" target="_blank" rel="nofollow noopener noreferrer">https://support.google.com/displayvideo/answer/7556661</a>) and AdSense invalid traffic policy, including the prior-60-days withholding provision (<a href="https://support.google.com/adsense/answer/57153" target="_blank" rel="nofollow noopener noreferrer">https://support.google.com/adsense/answer/57153</a>).</li>
-        <li><strong>Planning assumptions:</strong> the 5&ndash;15% IVT range is an industry planning assumption drawn from verification-vendor benchmarks, not a measured constant for any specific buy. Actual rates vary by channel, format, and supply path; use your own MRC-accredited verification data where available.</li>
+        <li><strong>Planning assumptions:</strong> the 10&ndash;20% open-web and ~29% mobile-app anchors are taken from the dated vendor studies above, not measured constants for any specific buy. Actual rates vary by channel, format, and supply path; use your own MRC-accredited verification data where available.</li>
       </ul>
     </div>
 
